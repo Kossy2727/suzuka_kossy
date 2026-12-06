@@ -1,0 +1,20 @@
+<section id="desk">
+  <h2>保存と公開</h2>
+  <p id="location"></p><p id="draft-state" aria-live="polite"></p>
+  <div class="actions">
+    <button type="button" id="save-draft">下書きを保存</button>
+    <button type="button" id="sync">GitHubの最新版を取得</button>
+    <button type="button" id="review">公開内容を確認</button>
+    <button type="button" id="recheck" hidden>配信結果を再確認</button>
+  </div>
+  <section id="confirmation" hidden><h3>本番に送る差分</h3><p>− は変更前、＋ は変更後です。</p><pre id="diff"></pre>
+    <button type="button" id="publish">本番サイトへ反映</button>
+    <button type="button" id="cancel-publish">確認を閉じる</button>
+  </section>
+  <details><summary>バックアップと終了</summary>
+    <label>保存前のバックアップ<select id="backups"></select></label>
+    <button type="button" id="restore">選んだ状態を下書きに復元</button>
+    <button type="button" id="discard">下書きを退避して制作版に戻す</button>
+    <button type="button" id="stop">管理室を終了</button>
+  </details>
+</section>

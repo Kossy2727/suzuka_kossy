@@ -86,3 +86,10 @@ iframe {
 a {
   color:#234f7c;
 }
+#desk { margin: 2rem 0; padding: 1.2rem; border: 1px solid #879d93; }
+#desk pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 24rem; overflow: auto; }
+#location { overflow-wrap: anywhere; font-size: .9rem; }
+#desk details { margin-top: 1rem; }
+#desk select { display: block; margin-block: .4rem; max-width: 100%; font: inherit; }
+#publish, #save-draft { background: #244e41; color: white; }
+#status { white-space: pre-line; overflow-wrap: anywhere; }

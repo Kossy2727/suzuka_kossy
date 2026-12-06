@@ -47,18 +47,24 @@ function paint() {
   }
 }
 async function preview() {
+  if(window.management) {
+    const result=await window.management.preview(draft);
+    $('iframe').src=result.url; $('#open-preview').href=result.url;
+    return;
+  }
   const response = await fetch('preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(draft)});
   const result = await response.json();
   if(!response.ok) throw Error(result.error);
   $('iframe').src = result.url; $('#open-preview').href = result.url;
 }
 async function start() {
-  initial = await (await fetch('settings')).json(); draft = clone(initial); paint();
+  initial = window.management ? await window.management.load() : await (await fetch('settings')).json();
+  draft = clone(initial); paint();
   $('#form').onsubmit = async e => {
     e.preventDefault();
     try { await preview(); status('下書きをプレビューに反映しました。'); } catch(error) {status(error.message);}
   };
-  $('#reset').onclick = () => {draft = clone(initial); paint(); $('iframe').src='../'; $('#open-preview').href='../';status('読み込み時の設定に戻しました。');};
+  $('#reset').onclick = () => {draft = clone(initial); paint(); const url=window.management?.resetPreview() || '../'; $('iframe').src=url; $('#open-preview').href=url;status('読み込み時の設定に戻しました。');};
   $('#add').onclick = () => {
     const now = new Date();
     const date = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(now);
@@ -91,5 +97,6 @@ async function start() {
     } catch(error) {draft=before;paint();status(error.message);}
     e.target.value='';
   };
+  window.management?.connect();
 }
 start().catch(error => status('読み込みに失敗しました。'+error.message));

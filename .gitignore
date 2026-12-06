@@ -7,5 +7,6 @@ private/
 originals/
 .env*
 .verification/
+.local-admin/
 .DS_Store
 Thumbs.db
