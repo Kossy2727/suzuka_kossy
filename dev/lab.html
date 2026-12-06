@@ -8,12 +8,13 @@
 <link rel="stylesheet" href="editor.css">
 </head>
 <body>
-<main><a href="editor.html">編集室に戻る</a><p class="en">Media preview</p><h1>素材の閲覧テスト</h1><p>表紙イラストと動作確認用の図形・音を使っています。各ボタンを押すと素材が読み込まれます。</p><div class="actions" id="samples"></div>
+<main><a href="editor.html">編集室に戻る</a><p class="en">Media preview</p><h1>素材の閲覧テスト</h1><p>現在の表紙画像と動作確認用の図形・音を使っています。各ボタンを押すと素材が読み込まれます。</p><div class="actions" id="samples"></div>
 </main>
 <script type="module">
 import {mediaButton} from '../media.js';
+const {site} = await (await fetch('settings')).json();
 const items = [
-  {kind:'photo',title:'表紙を拡大',path:'art/cover.webp',alt:'青い空と校舎の表紙イラスト'},
+  {kind:'photo',title:'表紙を拡大',path:site.cover,alt:site.coverAlt},
   {kind:'video',title:'動画を再生',path:'dev/sample.mp4'},
   {kind:'audio',title:'音声を再生',path:'dev/tone.wav'},
   {kind:'pdf',title:'PDFを開く',path:'dev/sample.pdf'}

@@ -33,6 +33,9 @@ async function run() {
       await frame.getByRole('button',{name:'2021年度 中学一年'}).click();
       await page.locator('#credit').click();assert(await page.locator('#credit-dialog').isVisible());await page.keyboard.press('Escape');
       await page.evaluate(()=>{document.activeElement.blur();scrollTo(0,0)});
+      // Keep the pointer outside the year selector in both captures. Scrolling
+      // an iframe under a stationary pointer can otherwise activate :hover.
+      await page.mouse.move(0,0);
       await page.screenshot({path:path.join(dest,device+'.png'),animations:'disabled'});
       const before = await frame.locator('.spread').screenshot();
       // Compare the existing module after adding a separate published project to a temporary source copy.

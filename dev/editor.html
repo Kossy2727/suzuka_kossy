@@ -13,7 +13,7 @@
 </header>
 <main><p class="en">Local editing desk</p><h1>ローカル編集室</h1><p>下書きをプレビューし、使いたい設定を書き出して config フォルダに保存してください。</p>
 <form id="form">
-<fieldset><legend>表紙</legend><label>タイトル<textarea data-key="title" required></textarea></label><label>紹介文<textarea data-key="intro" required></textarea></label><div id="sliders"></div><label><input type="checkbox" data-key="motion"> 控えめなアニメーションを使う</label></fieldset>
+<fieldset><legend>表紙と結び</legend><label>縦組みの題字（改行で次の列へ）<textarea data-key="title" required></textarea></label><label>結びに載せる紹介文<textarea data-key="intro" required></textarea></label><label>表紙の代替テキスト<textarea data-key="coverAlt" required></textarea></label><label>撮影・素材について<textarea data-key="credit" required></textarea></label><div id="sliders"></div><label><input type="checkbox" data-key="motion"> スクロールに合わせて風景と題字を動かす</label></fieldset>
 <fieldset><legend>企画</legend><div id="modules"></div></fieldset>
 <fieldset><legend>更新履歴</legend><div id="history"></div><button type="button" id="add">履歴を追加</button></fieldset>
 <div class="actions"><button type="submit">下書きをプレビュー</button><button type="button" id="reset">読み込み時の設定に戻す</button><label class="import">設定を読み込む<input id="import" type="file" accept=".json"></label></div><div id="exports"></div><p role="status" id="status"></p></form>

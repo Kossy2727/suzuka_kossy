@@ -64,6 +64,31 @@ def multiline(value):
     return "<br>".join(escape(value).splitlines())
 
 
+def chapter(row, base):
+    """Use the shared spread, or let an independent document compose the entire scene."""
+    title = escape(row["title"])
+    ident = row["id"]
+    frame = ""
+    if row["inline"]:
+        frame = f'<iframe class="module" loading="lazy" src="{base}{escape(row["inline"])}" title="{title}"></iframe>'
+    link = ""
+    if row["page"]:
+        link = f'<a class="textlink" href="{base}{escape(row["page"])}">{title}を開く</a>'
+    layout = row.get("scene", "spread")
+    if layout == "canvas" and frame:
+        return f'<section class="chapter canvas" id="{ident}"><h2 class="sr-only">{title}</h2>{frame}{link}</section>'
+    if layout != "spread":
+        raise ValueError(f"{ident} の scene を確認してください。canvas には inline が必要です。")
+    image = ""
+    if row.get("image"):
+        alt = escape(row.get("imageAlt", ""))
+        image = f'<figure class="print"><img loading="lazy" src="{base}{escape(row["image"])}" alt="{alt}"></figure>'
+    spread = "spread-layout" if image else "single-layout"
+    return (f'<section class="chapter" id="{ident}"><div class="{spread}">{image}'
+            f'<div class="chapter-text"><h2>{title}</h2><p class="subtitle">{escape(row["subtitle"])}</p>'
+            f'{frame}{link}</div></div></section>')
+
+
 def render(root, dest, data):
     site, records, updates = (data[key] for key in KEYS)
     source = root / "site"
@@ -71,7 +96,8 @@ def render(root, dest, data):
     for field in ("name", "title", "intro", "credit", "coverAlt"):
         if not isinstance(site[field], str) or not site[field].strip():
             raise ValueError(f"{field} の文字列を入力してください。")
-    for name in ["main.css", "shell.js", "embed.js", "media.js", "art/mark.svg", site["cover"], site["coverSmall"]]:
+    for name in ["main.css", "shell.js", "exhibition.css", "exhibition.js", "embed.js", "media.js",
+                 "art/mark.svg", site["cover"], site["coverSmall"]]:
         copy_file(source, name, dest)
     for base in site["storage"].values():
         parts = urlsplit(base)
@@ -100,7 +126,7 @@ def render(root, dest, data):
     nav = "".join(f'<a href="#{row["id"]}">{escape(row["title"])}</a>' for row in visible)
     name = escape(site["name"])
     detail_nav = nav.replace('href="#', 'href="../../#')
-    header = template[template.index('<header'):template.index('<main>')]
+    header = (source / "detail-header.html").read_text(encoding="utf-8")
     header = fill(header, {"NAME":name,"NAV":detail_nav}).replace('href="#top"','href="../../#top"').replace('href="#about"','href="../../#about"')
     header = '<a class="skip" href="#content">本文へ移動</a>' + header
     sections = []
@@ -125,12 +151,7 @@ def render(root, dest, data):
                     depth = len(Path(path).parts) - 1
                     adjusted = header.replace('href="../../', 'href="' + "../" * depth + "../../")
                     put(dest / base, path, html.replace("{{COMMON_HEADER}}", adjusted))
-        prefix = escape(base)
-        title = escape(row["title"])
-        link = f'<a class="textlink" href="{prefix}{escape(row["page"])}">{title}を開く</a>' if row["page"] else ""
-        image = f'<img class="intro-image" loading="lazy" src="{prefix}{escape(row["image"])}" alt="">' if row.get("image") else ""
-        frame = f'<iframe class="module" loading="lazy" src="{prefix}{escape(row["inline"])}" title="{title}"></iframe>' if row["inline"] else ""
-        sections.append(f'<section class="section" id="{ident}"><div class="sect-head"><div><p class="minor">{escape(row["label"])}</p><h2>{title}</h2></div><div class="sect-side"><p>{escape(row["subtitle"])}</p>{link}</div></div>{image}{frame}</section>')
+        sections.append(chapter(row, escape(base)))
     history = []
     for entry in sorted(updates,key=lambda entry: entry["date"],reverse=True):
         day = date.fromisoformat(entry["date"])
