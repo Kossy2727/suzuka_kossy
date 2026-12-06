@@ -1,0 +1,13 @@
+[
+  {
+    "id": "years",
+    "title": "六年間の年譜",
+    "subtitle": "2021年度から2026年度まで",
+    "label": "Chronology",
+    "order": 10,
+    "visible": true,
+    "inline": "inline.html",
+    "page": "index.html",
+    "image": ""
+  }
+]

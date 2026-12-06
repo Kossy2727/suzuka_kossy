@@ -1,0 +1,88 @@
+* {
+  box-sizing:border-box;
+}
+body {
+  margin:0;
+  color:#213743;
+  background:#faf9f5;
+  font:1rem/1.65 system-ui,sans-serif;
+}
+header,main {
+  max-width:1000px;
+  margin:auto;
+  padding:1.3rem;
+}
+header,.actions,#exports {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.7rem;
+  flex-wrap:wrap;
+}
+header {
+  border-bottom:1px solid #a9b7ba;
+}
+header span,.en {
+  font:italic 1.15rem Georgia;
+  color:#245387;
+}
+h1,h2,legend {
+  font-family:"Yu Mincho",serif;
+}
+fieldset {
+  margin:1.3rem 0;
+  border:1px solid #bdc7c7;
+  padding:1rem;
+}
+legend {
+  font-size:1.3rem;
+}
+label {
+  display:block;
+  margin:.6rem 0;
+}
+input,textarea,button {
+  font:inherit;
+}
+textarea,input[type=text],input[type=number],input[type=date] {
+  display:block;
+  width:100%;
+  padding:.45rem;
+}
+input[type=range] {
+  width:min(330px,90%);
+  display:block;
+}
+button,.import {
+  background:#eef2ec;
+  color:#193c52;
+  border:1px solid #9aaeb2;
+  padding:.5rem .85rem;
+  cursor:pointer;
+}
+button[type=submit] {
+  background:#234f7c;
+  color:white;
+}
+.import input {
+  display:block;
+  max-width:15rem;
+}
+.item {
+  border-top:1px solid #ccd5d0;
+  padding:.5rem 0;
+}
+iframe {
+  display:block;
+  margin-top:.5rem;
+  width:100%;
+  height:72vh;
+  border:1px solid #a9b7ba;
+}
+.actions,#exports {
+  justify-content:flex-start;
+  margin:1rem 0;
+}
+a {
+  color:#234f7c;
+}

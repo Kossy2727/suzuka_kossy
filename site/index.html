@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#faf9f5">
+<title>{{NAME}} ｜ 卒業記念アーカイブ</title>
+<link rel="icon" href="art/mark.svg">
+<link rel="stylesheet" href="main.css">
+<script src="shell.js" defer></script>
+</head>
+<body id="top" class="{{MOTION}}" style="{{STYLE}}">
+<a class="skip" href="#archive">本文へ移動</a>
+<header class="mast"><a class="brand" href="#top" aria-label="{{NAME}} トップ"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>{{NAME}}</a><span class="mastnote">卒業記念アーカイブ</span><div class="head-end"><span class="era">2021 <b></b> 2027</span><button id="menu-open" class="menu" aria-haspopup="dialog" aria-controls="menu-dialog"><span class="hamb"><i></i><i></i></span>目次</button></div>
+</header>
+<dialog id="menu-dialog"><div class="dialog-head"><p class="minor">Contents</p><button class="plain" data-close>閉じる ×</button></div><h2>目次</h2>
+<nav aria-label="サイト内目次"><a href="#top">表紙</a>{{NAV}}<a href="#about">このサイトについて</a>
+</nav>
+</dialog>
+<main>
+<figure class="cover-block"><div class="cover"><picture><source media="(max-width:600px)" srcset="{{SMALL}}"><img id="cover-art" src="{{COVER}}" alt="{{ALT}}" fetchpriority="high" width="1536" height="1024"></picture>
+<div class="shade"></div><div class="cover-type"><p class="eyebrow"><span></span>GRADUATION ARCHIVE</p><h1>{{TITLE}}</h1><p class="cover-intro">{{INTRO}}</p></div><span class="cover-years" aria-label="2021年から2027年">2021 <i></i> 2027</span></div>
+<figcaption><button id="credit" class="caption" aria-haspopup="dialog"><span class="blue-square"></span>表紙作品 <span>／</span> 空と校舎</button><a class="scroll" href="#archive"><span aria-hidden="true">↓</span> Scroll</a></figcaption>
+</figure>
+<dialog id="credit-dialog"><div class="dialog-head"><p class="minor">Cover artwork</p><button class="plain" data-close>閉じる ×</button></div><h2>空と校舎</h2><p>{{CREDIT}}</p>
+</dialog>
+<div id="archive">{{SECTIONS}}</div>
+<section class="about lower" id="about"><div><p class="minor">Colophon</p><h2>このサイトについて</h2></div><p>2021年から2027年まで、中高一貫校で過ごす六年間を記録する個人制作の卒業記念アーカイブです。写真や映像、音、資料を、紙の卒業文集から続くこの場所に残していきます。</p>
+</section>
+<section class="history lower"><div><p class="minor">Updates</p><h2>更新履歴</h2></div><ul>{{UPDATES}}</ul>
+</section>
+</main>
+<footer><a class="brand" href="#top">{{NAME}}</a><span>個人制作の卒業記念サイト</span><a href="#top">ページの先頭へ ↑</a>
+</footer>
+</body>
+</html>

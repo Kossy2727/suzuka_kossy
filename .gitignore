@@ -1,0 +1,11 @@
+dist/
+.preview/
+__pycache__/
+*.pyc
+node_modules/
+private/
+originals/
+.env*
+.verification/
+.DS_Store
+Thumbs.db

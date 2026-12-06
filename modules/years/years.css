@@ -1,0 +1,119 @@
+* {
+  box-sizing:border-box;
+}
+.inline {
+  margin:0;
+  color:#233c4b;
+  font-family:Georgia,"Yu Mincho",serif;
+}
+.spread {
+  display:grid;
+  grid-template-columns:1fr 1.1fr;
+  align-items:center;
+  background:#edf1ec;
+  border-block:1px solid #bdc8c4;
+  padding:clamp(1.2rem,3vw,3rem);
+  gap:2rem;
+}
+.dial {
+  position:relative;
+  padding-left:1.25rem;
+  border-left:3px solid #38669a;
+}
+.year-line {
+  display:flex;
+  gap:.7rem;
+  align-items:baseline;
+}
+.year-line #year {
+  font:normal clamp(3rem,6vw,6rem)/1 Georgia,serif;
+  letter-spacing:-.07em;
+}
+.suffix,#grade {
+  font-size:.88rem;
+}
+.dial p {
+  margin:.5rem 0 0;
+}
+.chooser {
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  border-top:1px solid #9baaa8;
+}
+.chooser button {
+  font:1rem Georgia,serif;
+  min-height:50px;
+  border:0;
+  border-bottom:2px solid transparent;
+  background:none;
+  color:#334952;
+  cursor:pointer;
+}
+.chooser button[aria-pressed=true] {
+  background:#234f7c;
+  color:white;
+  border-color:#234f7c;
+}
+.chooser button:hover {
+  box-shadow:inset 0 -2px #315a85;
+}
+button:focus-visible {
+  outline:3px solid #be6b12;
+  outline-offset:2px;
+}
+.detail {
+  max-width:1050px;
+  margin:auto;
+  padding:clamp(2rem,7vw,6rem) var(--pad);
+}
+.detail h1 {
+  font-family:var(--serif);
+  font-size:clamp(2.3rem,6vw,5rem);
+  font-weight:500;
+  margin:.2em 0;
+}
+.kicker {
+  font:italic 1.25rem Georgia;
+  color:var(--blue);
+}
+#year-list {
+  list-style:none;
+  padding:0;
+  margin:2.5rem 0;
+}
+#year-list li {
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  border-top:1px solid var(--line);
+  padding:1rem 0;
+  align-items:center;
+}
+#year-list strong {
+  font:2.5rem Georgia,serif;
+  color:#234f7c;
+}
+#year-list small {
+  font:.9rem Georgia,serif;
+}
+.backlink {
+  text-decoration:underline;
+  text-underline-offset:.3em;
+}
+@media(max-width:640px) {
+  .spread {
+    grid-template-columns:1fr;
+    gap:1.2rem;
+  }
+  .chooser button {
+    font-size:.95rem;
+  }
+  .dial {
+    padding-left:.8rem;
+  }
+  #year-list li {
+    grid-template-columns:1fr 1fr;
+  }
+  #year-list small {
+    grid-column:2;
+  }
+}
