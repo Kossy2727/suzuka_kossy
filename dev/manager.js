@@ -72,7 +72,10 @@ window.management = (() => {
     async review() {
       requireSaved();const result=await post('review');confirmation=result.confirmation;
       el('diff').textContent=Object.values(result.diff).join('\n');
-      el('confirmation').hidden=false;status('公開先は Kossy2727/suzuka_kossy の main です。差分を確認してください。');
+      const includesCode = result.base !== result.remote;
+      el('confirmation').hidden=false;
+      status(includesCode ? '初回の機能更新を含みます。企画・年譜・管理室の差分を確認してください。'
+        : '公開先は Kossy2727/suzuka_kossy の main です。差分を確認してください。');
     },
     async publish() {
       requireSaved();if(!confirmation)throw Error('公開差分を再確認してください。');
@@ -99,6 +102,7 @@ window.management = (() => {
       if(!r.ok)throw Error(state.error);return state.data;
     },
     async preview(data) {return post('preview',{data});},
+    async importEvents(json,existing) {return post('event-import',{json,existing});},
     resetPreview() {return state.draftUrl||state.baseUrl;},
     mark,
     connect() {
@@ -107,6 +111,7 @@ window.management = (() => {
       el('form').append(extra);extra.append(summary,document.querySelector('.import'),el('exports'));
       el('desk').before(el('status'));
       applyState(state);
+      window.timelineEditor?.connect();
       el('form').addEventListener('input',mark);
       el('form').addEventListener('click',()=>setTimeout(mark,0));
       window.addEventListener('beforeunload',event=>{if(dirty()){event.preventDefault();event.returnValue='';}});

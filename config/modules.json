@@ -1,7 +1,7 @@
 [
   {
     "id": "years",
-    "title": "六年間の年譜",
+    "title": "六年間の軌跡",
     "subtitle": "2021年度から2026年度まで",
     "label": "Chronology",
     "order": 10,
@@ -10,5 +10,82 @@
     "page": "index.html",
     "image": "desk.webp",
     "imageAlt": "斜めに日が差す木の机と椅子のイメージ"
+  },
+  {
+    "id": "school-days",
+    "title": "いつもの鈴中",
+    "subtitle": "教室や廊下など、日常の校内風景を集めます。",
+    "order": 20,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
+  },
+  {
+    "id": "blackboard",
+    "title": "黒板の記録",
+    "subtitle": "学年団の黒板の日々の変化を記録します。",
+    "order": 30,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
+  },
+  {
+    "id": "virtual-school",
+    "title": "バーチャル鈴中",
+    "subtitle": "写真や映像で校内を巡ります。",
+    "order": 40,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
+  },
+  {
+    "id": "sounds",
+    "title": "音で振り返る鈴中",
+    "subtitle": "チャイムや校内の環境音を記録します。",
+    "order": 50,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
+  },
+  {
+    "id": "newsletters",
+    "title": "学年通信アーカイブ",
+    "subtitle": "過去の学年通信を集めます。",
+    "order": 60,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
+  },
+  {
+    "id": "teachers",
+    "title": "先生からのメッセージ",
+    "subtitle": "お世話になった先生方からのメッセージを届けます。",
+    "order": 70,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
+  },
+  {
+    "id": "details",
+    "title": "鈴中の細部",
+    "subtitle": "普段は通り過ぎてしまう校内の細かな風景を記録します。",
+    "order": 80,
+    "visible": true,
+    "inline": "",
+    "page": "index.html",
+    "image": "",
+    "preparing": true
   }
 ]

@@ -117,3 +117,28 @@ button:focus-visible {
     grid-column:2;
   }
 }
+.timeline .fiscal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin: 2rem 0 3rem;
+  border-block: 1px solid var(--line);
+}
+.fiscal-nav a { padding: .65rem .3rem; text-decoration: underline; text-underline-offset: .3em; }
+.fiscal-nav span, .fiscal-year h2 span { font-size: .52em; margin-left: .3em; }
+.fiscal-year { display: grid; grid-template-columns: minmax(10rem, 1fr) 2fr; gap: 1rem 2.5rem; padding: 2.5rem 0; border-top: 1px solid var(--line); }
+.fiscal-year header p, .event-date, .articles small { color: #475c51; font-size: .91rem; }
+.fiscal-year h2 { font-size: clamp(2.1rem, 5vw, 4rem); }
+.no-events { align-self: center; color: #475c51; }
+.timeline .events { list-style: none; padding: 0; margin: .5rem 0 0; border-left: 1px solid #9daea4; }
+.events > li { position: relative; padding: 0 0 1.8rem 1.35rem; }
+.events > li::before { content: ""; position: absolute; top: .56rem; left: -.22rem; width: .4rem; height: .4rem; border-radius: 50%; background: #405f50; }
+.events h3 { margin: .2em 0; font: 600 clamp(1.25rem, 3vw, 1.8rem)/1.45 var(--serif); }
+.events .description, .events .note { white-space: pre-line; }
+.events .note { margin-top: .4rem; color: #475c51; }
+.articles { padding-left: 1.15rem; margin-block: .65rem; overflow-wrap: anywhere; }
+.articles a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 590px) {
+  .fiscal-year { grid-template-columns: 1fr; padding: 1.65rem 0; }
+  .timeline .fiscal-nav { margin-block: 1.3rem 2rem; gap: .1rem .65rem; }
+}

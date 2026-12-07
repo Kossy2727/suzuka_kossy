@@ -12,12 +12,13 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 
 from build import read, render
-from editor_store import DeskError, Drafts, FILES, atomic_write, encoded, fingerprint, validate
+from editor_store import DeskError, Drafts, FILES, atomic_write, encoded, fingerprint, publishable, validate
 
 REPO = "Kossy2727/suzuka_kossy"
 PUBLIC = "https://kossy2727.github.io/suzuka_kossy/"
 API = f"https://api.github.com/repos/{REPO}/actions"
 ALLOWED_REMOTES = {f"https://github.com/{REPO}", f"git@github.com:{REPO}", f"ssh://git@github.com/{REPO}"}
+PREPARED_REF = "refs/suzuka-admin/prepared"
 
 
 def find_git():
@@ -92,15 +93,20 @@ class Publisher:
         self.clean()
         head = self.head()
         self.drafts.check_revision(head, revision)
-        if self.remote() != head:
+        remote = self.remote()
+        if remote != head and not self.prepared(head, remote):
             raise DeskError("GitHubとローカルの main が異なります。下書きを退避し、最新版を取得して差分を確認してください。")
         draft = self.drafts.load()
-        if not draft or draft["base"] != head or draft["source"] != fingerprint(self.drafts.source()):
+        if draft and (draft["base"] != head or draft["source"] != fingerprint(self.drafts.source())):
             raise DeskError("現在の制作版を基準に下書きを保存してください。")
         for name in FILES:
             if self.git("rev-parse",head+":"+name) != self.git("hash-object",name):
                 raise DeskError("制作フォルダの設定とGitの基準が一致しません。差分を確認してください。")
-        return head
+        return head, remote
+
+    def prepared(self, head, remote):
+        marked = self.git("for-each-ref","--format=%(objectname)",PREPARED_REF)
+        return marked == head and self.git("show","-s","--format=%P",head) == remote
 
     def sync(self, revision):
         self.clean()
@@ -109,6 +115,8 @@ class Publisher:
         target = self.remote()
         if target == head:
             return "すでにGitHubの最新版です。"
+        if self.prepared(head, target):
+            return "初回の年譜機能の更新が公開待ちです。「公開内容を確認」で差分を確認できます。"
         if self.drafts.load():
             raise DeskError("保存した下書きがあります。退避してから同期し、新しい制作版と見比べてください。")
         if self.git("merge-base",head,target) != head:
@@ -120,10 +128,18 @@ class Publisher:
         return "最新版を取得しました。管理室のプログラム更新も使用するには、終了してショートカットで開き直してください。"
 
     def review(self, revision):
-        head = self.ready(revision)
-        changes = self.drafts.changes()
-        validate(self.root,self.drafts.load()["data"])
-        return {"diff":changes,"base":head,"confirmation":fingerprint([head,revision,changes])}
+        head, remote = self.ready(revision)
+        draft = self.drafts.load()
+        data = draft["data"] if draft else self.drafts.source()
+        validate(self.root,data)
+        settings = self.drafts.changes(publishable(data))
+        changes = dict(settings)
+        if head != remote:
+            changes = {"更新の差分": self.git("diff",remote,head,"--"), **settings}
+        if not changes:
+            raise DeskError("公開する変更がありません。非表示の行事は下書きに保存されています。")
+        return {"diff":changes,"settings":list(settings),"base":head,"remote":remote,
+                "confirmation":fingerprint([head,remote,revision,changes])}
 
     def write_receipt(self, record):
         atomic_write(self.receipt, encoded(record))
@@ -143,7 +159,8 @@ class Publisher:
             raise DeskError("確認した差分が変わりました。もう一度、公開内容を確認してください。")
         head = review["base"]
         draft = self.drafts.load()
-        names = sorted(review["diff"])
+        data = publishable(draft["data"] if draft else self.drafts.source())
+        names = sorted(review["settings"])
         if not set(names) <= set(FILES):
             raise DeskError("確認対象外のファイルがあります。")
         self.drafts.backup("公開前",head)
@@ -153,28 +170,33 @@ class Publisher:
             self.git("worktree","add","--quiet","--detach",str(candidate),head)
             try:
                 for name in names:
-                    (candidate/name).write_bytes(encoded(draft["data"][Path(name).stem]))
+                    (candidate/name).write_bytes(encoded(data[Path(name).stem]))
                 self.verify_candidate(candidate)
                 built = Path(tmp)/"built"
-                render(candidate,built,draft["data"])
-                digest = hashlib.sha256((built/"index.html").read_bytes()).hexdigest()
+                render(candidate,built,data)
+                verified_pages = ("index.html","modules/years/index.html")
+                hashes = {page:hashlib.sha256((built/page).read_bytes()).hexdigest()
+                          for page in verified_pages if (built/page).is_file()}
                 if sorted(self.git("diff","--name-only",cwd=candidate).splitlines()) != names:
                     raise DeskError("公開候補の変更ファイルが確認内容と異なります。")
                 for name in names:
-                    if (candidate/name).read_bytes() != encoded(draft["data"][Path(name).stem]):
+                    if (candidate/name).read_bytes() != encoded(data[Path(name).stem]):
                         raise DeskError("テスト後に設定が変わったため停止しました。")
                 reviewed = {name:self.git("hash-object",name,cwd=candidate) for name in names}
-                self.git("-c","user.name=卒業記念サイト管理室","-c","user.email=archive-editor@localhost",
-                         "commit","--only","-m","管理室で確認した設定を更新","--",*names,cwd=candidate)
+                if names:
+                    self.git("-c","user.name=卒業記念サイト管理室","-c","user.email=archive-editor@localhost",
+                             "commit","--only","-m","管理室で確認した設定を更新","--",*names,cwd=candidate)
                 sha = self.git("rev-parse","HEAD",cwd=candidate)
                 if sorted(self.git("diff","--name-only",head,sha,cwd=candidate).splitlines()) != names:
                     raise DeskError("コミットに確認対象外の差分があります。")
                 for name in names:
                     if self.git("rev-parse",sha+":"+name,cwd=candidate) != reviewed[name]:
                         raise DeskError("コミットされた設定が確認内容と異なります。")
-                self.ready(revision)
+                if self.ready(revision) != (head, review["remote"]):
+                    raise DeskError("公開の基準が変わったため停止しました。")
                 self.git("update-ref","refs/suzuka-admin/releases/"+sha,sha)
-                record = {"sha":sha,"base":head,"draft":fingerprint(draft),"html":digest,"complete":False}
+                record = {"sha":sha,"base":head,"remote":review["remote"],
+                          "draft":fingerprint(draft),"pages":hashes,"complete":False}
                 self.write_receipt(record)
                 progress("GitHubへ送信しています。初回は認証画面を確認してください。")
                 self.git("push","origin",sha+":refs/heads/main",timeout=240)
@@ -189,7 +211,7 @@ class Publisher:
         sha = record["sha"]
         target = self.remote()
         if target != sha:
-            if target == record["base"]:
+            if target == record.get("remote",record["base"]):
                 raise DeskError("この公開候補の送信は確認できません。下書きは保持されています。差分を再確認して送信できます。")
             raise DeskError("GitHubの main は別のコミットです。履歴を確認してください。")
         progress("送信済み。GitHub Actionsの配信結果を確認しています。")
@@ -202,7 +224,9 @@ class Publisher:
                 jobs = request(f"{API}/runs/{run['id']}/attempts/{run['run_attempt']}/jobs")
                 if not any(j["name"] == "deploy" and j["conclusion"] == "success" for j in jobs["jobs"]):
                     raise DeskError("deployジョブの成功を確認できません。GitHub Actionsを確認してください。")
-                if hashlib.sha256(request(PUBLIC+"?release="+sha,raw=True)).hexdigest() == record["html"]:
+                pages = record["pages"] if "pages" in record else {"index.html":record["html"]}
+                if all(hashlib.sha256(request(PUBLIC+page+"?release="+sha,raw=True)).hexdigest() == digest
+                       for page,digest in pages.items()):
                     self.clean()
                     if self.remote() != sha:
                         raise DeskError("確認中にGitHubが更新されました。最新版を確認してください。")
@@ -210,7 +234,9 @@ class Publisher:
                         raise DeskError("配信後に制作フォルダの履歴が変わりました。下書きを保持して停止します。")
                     if self.head() != sha:
                         self.git("merge","--ff-only",sha)
-                    if fingerprint(self.drafts.load()) == record["draft"]:
+                    draft = self.drafts.load()
+                    if draft and fingerprint(draft) == record["draft"]:
+                        self.drafts.retain_private(draft["data"])
                         self.drafts.draft.unlink(missing_ok=True)
                     record.update(complete=True,run=run["html_url"])
                     self.write_receipt(record)

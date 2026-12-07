@@ -9,9 +9,10 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 from datetime import datetime, timedelta, timezone
+from timeline import timeline_markup, validate_events
 
 ROOT = Path(__file__).resolve().parents[1]
-KEYS = ("site", "modules", "updates")
+KEYS = ("site", "modules", "updates", "events")
 
 
 def today():
@@ -84,13 +85,15 @@ def chapter(row, base):
         alt = escape(row.get("imageAlt", ""))
         image = f'<figure class="print"><img loading="lazy" src="{base}{escape(row["image"])}" alt="{alt}"></figure>'
     spread = "spread-layout" if image else "single-layout"
+    notice = '<p>準備中</p>' if row.get("preparing") else ""
     return (f'<section class="chapter" id="{ident}"><div class="{spread}">{image}'
             f'<div class="chapter-text"><h2>{title}</h2><p class="subtitle">{escape(row["subtitle"])}</p>'
-            f'{frame}{link}</div></div></section>')
+            f'{notice}{frame}{link}</div></div></section>')
 
 
 def render(root, dest, data):
-    site, records, updates = (data[key] for key in KEYS)
+    site, records, updates, events = (data[key] for key in KEYS)
+    validate_events(events)
     source = root / "site"
     template = (source / "index.html").read_text(encoding="utf-8")
     for field in ("name", "title", "intro", "credit", "coverAlt"):
@@ -147,10 +150,15 @@ def render(root, dest, data):
                 html = file.read_text(encoding="utf-8")
                 if not re.search(r'<meta\s+name=["\']robots["\']\s+content=["\']noindex\b', html, re.I):
                     raise ValueError(f"{path} に noindex を設定してください。")
-                if "{{COMMON_HEADER}}" in html:
-                    depth = len(Path(path).parts) - 1
-                    adjusted = header.replace('href="../../', 'href="' + "../" * depth + "../../")
-                    put(dest / base, path, html.replace("{{COMMON_HEADER}}", adjusted))
+                depth = len(Path(path).parts) - 1
+                adjusted = header.replace('href="../../', 'href="' + "../" * depth + "../../")
+                parts = {"COMMON_HEADER": adjusted, "MODULE_TITLE": escape(row["title"]),
+                         "MODULE_SUBTITLE": escape(row["subtitle"])}
+                if ident == "years" and "{{TIMELINE}}" in html:
+                    parts["TIMELINE"] = timeline_markup(events)
+                html = re.sub(r"\{\{([A-Z_]+)\}\}",
+                              lambda match: parts.get(match[1], match[0]), html)
+                put(dest / base, path, html)
         sections.append(chapter(row, escape(base)))
     history = []
     for entry in sorted(updates,key=lambda entry: entry["date"],reverse=True):

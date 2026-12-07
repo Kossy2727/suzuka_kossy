@@ -21,6 +21,7 @@ from pathlib import Path
 from build import ROOT, render
 from editor_publish import Publisher
 from editor_store import DeskError, fingerprint
+from timeline import distinct_json, validate_events
 from serve import PREFIX, PreviewHandler, prepare
 
 PORT = 8137
@@ -122,6 +123,14 @@ class Desk:
         rev = payload.get("revision")
         if name == "preview":
             return {"url":self.preview(payload["data"])}
+        if name == "event-import":
+            try:
+                added = distinct_json(payload["json"])
+                validate_events(added)
+                validate_events(payload["existing"] + added)
+            except (ValueError, TypeError) as exc:
+                raise DeskError("一括登録を中止しました。 "+str(exc)) from exc
+            return {"added":added}
         if name == "review":
             result = self.publisher.review(rev)
             self.confirmation = result["confirmation"]
@@ -190,12 +199,15 @@ class Handler(BaseHTTPRequestHandler):
             dev = self.desk.root/"dev"
             if p in ("/","/editor.html"):
                 html = (dev/"editor.html").read_text(encoding="utf-8")
-                html = html.replace('src="editor.js"', 'src="manager.js"></script><script defer src="editor.js"')
+                html = html.replace('src="editor.js"', 'src="manager.js"></script><script defer src="timeline-editor.js"></script><script defer src="editor.js"')
+                html = html.replace("<!--年譜編集-->",(dev/"timeline-editor.html").read_text(encoding="utf-8"))
                 html = html.replace("<!--管理操作-->",(dev/"desk-controls.html").read_text(encoding="utf-8"))
                 html = html.replace('src="../"','src="about:blank"')
                 html = html.replace('下書きをプレビューし、使いたい設定を書き出して config フォルダに保存してください。','編集内容を下書きに保存し、差分を確認して公開します。')
                 return self.send(200,html.encode(),"text/html; charset=utf-8")
-            if p in ("/editor.js","/manager.js","/editor.css"):
+            if p == "/timeline-template.json":
+                return self.send(200,(dev/p[1:]).read_bytes())
+            if p in ("/editor.js","/manager.js","/editor.css","/timeline-editor.js"):
                 kind = "text/css" if p.endswith(".css") else "text/javascript"
                 return self.send(200,(dev/p[1:]).read_bytes(),kind+"; charset=utf-8")
             self.send(404,{"error":"ページがありません。"})

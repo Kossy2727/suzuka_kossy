@@ -1,0 +1,19 @@
+<fieldset id="timeline-editor">
+  <legend>六年間の軌跡・行事管理</legend>
+  <label>一覧の年度<select id="events-year"></select></label>
+  <button type="button" id="new-event">この年度に行事を追加</button>
+  <p id="events-count" aria-live="polite"></p>
+  <div id="events-list"></div>
+  <details>
+    <summary>JSONで一括登録</summary>
+    <p>追加する行事を入力したJSONを選んでください。既存の行事と重複する場合は取り込みを止めます。</p>
+    <a href="/timeline-template.json" download>JSONテンプレートを保存</a>
+    <label>取り込むJSONファイル<input type="file" id="events-import" accept=".json,application/json"></label>
+    <div id="events-review" hidden>
+      <p id="events-summary"></p><ul id="events-import-list"></ul>
+      <button type="button" id="accept-events">確認した行事を下書きに追加</button>
+      <button type="button" id="cancel-events">取り消す</button>
+    </div>
+    <p id="events-message" aria-live="polite"></p>
+  </details>
+</fieldset>

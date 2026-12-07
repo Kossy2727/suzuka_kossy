@@ -118,7 +118,8 @@ class ManagementTests(unittest.TestCase):
             with self.assertRaises(DeskError):
                 self.pub.check_result(lambda msg:None)
         self.assertFalse(self.pub.pending()["complete"])
-        result=[{"workflow_runs":[run]},{"jobs":[{"name":"deploy","conclusion":"success"}]},(target/"index.html").read_bytes()]
+        result=[{"workflow_runs":[run]},{"jobs":[{"name":"deploy","conclusion":"success"}]},
+                (target/"index.html").read_bytes(), (target/"modules/years/index.html").read_bytes()]
         with patch("editor_publish.request",side_effect=result):
             self.pub.check_result(lambda msg:None)
         self.assertEqual(self.pub.head(),sha)
@@ -133,3 +134,34 @@ class ManagementTests(unittest.TestCase):
                 self.pub.publish(rev,self.pub.review(rev)["confirmation"],lambda msg:None)
         self.assertEqual(self.pub.remote(),self.head)
         self.assertEqual(self.draft.load()["data"],self.data)
+
+    def test_explicitly_prepared_feature_requires_review_and_preserves_private_event(self):
+        (self.repo/"feature.txt").write_text("prepared feature")
+        self.pub.git("add","--","feature.txt")
+        self.pub.git("commit","-qm","feature")
+        local = self.pub.head()
+        self.data["events"] = [{"id":"private","year":2021,"title":"Local test","visible":False}]
+        rev = self.draft.revision(local)
+        self.draft.save(local,rev,self.data)
+        rev = self.draft.revision(local)
+        with self.assertRaises(DeskError):
+            self.pub.review(rev)
+        self.pub.git("update-ref","refs/suzuka-admin/prepared",local)
+        review = self.pub.review(rev)
+        self.assertIn("feature.txt",review["diff"]["更新の差分"])
+        self.assertNotIn("config/events.json",review["settings"])
+        target = self.base/"built"
+        render(self.repo,target,self.data)
+        def request(url, raw=False):
+            sha = self.pub.pending()["sha"]
+            if raw:
+                path = "modules/years/index.html" if "modules/years" in url else "index.html"
+                return (target/path).read_bytes()
+            if "/jobs" in url:
+                return {"jobs":[{"name":"deploy","conclusion":"success"}]}
+            return {"workflow_runs":[{"id":12,"head_sha":sha,"head_branch":"main","status":"completed",
+                                      "conclusion":"success","html_url":"https://example.invalid","run_attempt":1}]}
+        with patch.object(self.pub,"verify_candidate"), patch("editor_publish.request",side_effect=request):
+            self.pub.publish(rev,review["confirmation"],lambda msg:None)
+        self.assertEqual(self.pub.git("show","HEAD:config/events.json"), "[]")
+        self.assertEqual(self.draft.source()["events"],self.data["events"])

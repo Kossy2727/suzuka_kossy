@@ -23,6 +23,7 @@ function group(parent) {
   const item = document.createElement('div'); item.className = 'item'; parent.append(item); return item;
 }
 function paint() {
+  window.timelineEditor?.paint();
   for (const node of document.querySelectorAll('[data-key]')) {
     const key = node.dataset.key;
     if(node.type === 'checkbox') node.checked = draft.site[key]; else node.value = draft.site[key];
@@ -90,7 +91,7 @@ async function start() {
     try {
       const data = JSON.parse(await file.text());
       const key = file.name.split('.')[0];
-      if(data.site && data.modules && data.updates) draft = data;
+      if(data.site && data.modules && data.updates) draft = {...data,events:data.events ?? draft.events};
       else if(['site','modules','updates'].includes(key)) draft[key] = data;
       else throw Error('一括設定、site.json、modules.json、updates.json のいずれかを選んでください。');
       await preview(); paint(); status('設定を下書きに読み込みました。');
