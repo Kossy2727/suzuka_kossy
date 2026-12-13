@@ -2,7 +2,17 @@
 
 Graduation Archive 2021–2027
 
-## 管理マニュアル
+## note中継ページ
+
+卒業文集のQRコードは引き続き [サイトのルート](https://kossy2727.github.io/suzuka_kossy/) を開きます。[note中継ページ](https://kossy2727.github.io/suzuka_kossy/note/) と同じ内容を表示し、「noteを読む」を押すとnoteが開きます。
+
+noteのリンクを変えるときは `relay/index.html` の「noteを読む」の `href` を編集します。ルートURLと `/note/` の両方に反映されます。ローカルで確認するには `python tools/build_relay.py .preview/note-relay` で新規フォルダへ出力し、`python -m http.server 8142 --bind 127.0.0.1 --directory .preview/note-relay` で開きます。繰り返し確認するときは出力フォルダ名を変えます。
+
+本番切り替えは依頼主がプレビューを確認し、公開を明示した後に行います。GitHub Actionsは中継ページと `.nojekyll` を配信します。公開時はルートと `/note/` の表示、noteボタン、旧年譜の配信終了を確認します。旧版の復元用コードとローカルバックアップは保管します。
+
+## 旧卒業記念サイトの管理マニュアル（保管用）
+
+以下は卒業記念サイト制作時の記録です。
 
 卒業文集のQRコードから開く、2021–2027年の個人制作アーカイブです。全画面の廊下から机のある年譜へ進み、制作趣旨と更新履歴で終わります。廊下と机はAIで制作したイメージ画像です。実際の校内写真への差し替え手順は「細かな設定を変更する」にあります。
 
