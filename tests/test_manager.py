@@ -1,5 +1,6 @@
 """Real Git operations against a temporary bare remote. No accounts or live deployments."""
 import copy
+import json
 import os
 from pathlib import Path
 import shutil
@@ -140,7 +141,8 @@ class ManagementTests(unittest.TestCase):
         self.pub.git("add","--","feature.txt")
         self.pub.git("commit","-qm","feature")
         local = self.pub.head()
-        self.data["events"] = [{"id":"private","year":2021,"title":"Local test","visible":False}]
+        private_event = {"id":"test-manager-private-event","year":2021,"title":"Local test","visible":False}
+        self.data["events"].append(private_event)
         rev = self.draft.revision(local)
         self.draft.save(local,rev,self.data)
         rev = self.draft.revision(local)
@@ -163,5 +165,6 @@ class ManagementTests(unittest.TestCase):
                                       "conclusion":"success","html_url":"https://example.invalid","run_attempt":1}]}
         with patch.object(self.pub,"verify_candidate"), patch("editor_publish.request",side_effect=request):
             self.pub.publish(rev,review["confirmation"],lambda msg:None)
-        self.assertEqual(self.pub.git("show","HEAD:config/events.json"), "[]")
+        committed_events = json.loads(self.pub.git("show","HEAD:config/events.json"))
+        self.assertEqual(committed_events, self.original["events"])
         self.assertEqual(self.draft.source()["events"],self.data["events"])

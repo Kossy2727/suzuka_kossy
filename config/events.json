@@ -1,1 +1,4962 @@
-[]
+[
+  {
+    "id": "fy2021-entrance",
+    "year": 2021,
+    "start": "2021-04-05",
+    "end": "",
+    "title": "令和3年度 入学式",
+    "description": "鈴鹿中等教育学校の入学式が行われ、156人が入学しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%a5%e5%ad%a6%e5%bc%8f-2/",
+        "label": "入学式",
+        "published": "2021-04-05"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101856380.pdf",
+        "label": "保護者会広報誌『すずか』第104号",
+        "published": "2021-07-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-opening-and-welcome",
+    "year": 2021,
+    "start": "2021-04-08",
+    "end": "",
+    "title": "始業式・対面式",
+    "description": "各教室で放送を聴く形式で行われました。対面式では1年生代表と生徒会長がスピーチしました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%83%bb%e5%af%be%e9%9d%a2%e5%bc%8f/",
+        "label": "始業式・対面式",
+        "published": "2021-04-08"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%98%a5%e4%bc%91%e3%81%bf%e6%9c%80%e5%be%8c%e3%81%ae%e6%97%a5%e3%80%80%e6%98%8e%e6%97%a5%e3%81%8b%e3%82%89%e4%bb%a4%e5%92%8c%ef%bc%93%e5%b9%b4%e5%ba%a6/",
+        "label": "春休み最後の日 明日から令和３年度",
+        "published": "2021-04-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-orientation",
+    "year": 2021,
+    "start": "2021-04-12",
+    "end": "2021-04-13",
+    "title": "新入生オリエンテーション",
+    "description": "12日に通学路や学校周辺を歩く防災フィールドワークを行い、避難訓練も実施しました。13日には2年生のサポートを受け、ChromebookとClassiの使い方を練習しました。",
+    "note": "日付は記事で確認できた活動の範囲です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%98%b2%e7%81%bd%e5%ad%a6%e7%bf%92/",
+        "label": "防災学習",
+        "published": "2021-04-12"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%88%e8%bc%a9%e3%81%8b%e3%82%89%e5%be%8c%e8%bc%a9%e3%81%b8/",
+        "label": "先輩から後輩へ",
+        "published": "2021-04-13"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-student-council-speeches",
+    "year": 2021,
+    "start": "2021-04-19",
+    "end": "",
+    "title": "前期生徒会立会演説会",
+    "description": "7限目に候補者の演説がありました。感染症対策として、全校生徒が各教室で放送を聴きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%8d%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a/",
+        "label": "前期生徒会立会演説会",
+        "published": "2021-04-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-rice-planting",
+    "year": 2021,
+    "start": "2021-04-26",
+    "end": "",
+    "title": "農業体験（1年生）",
+    "description": "地域の農家の協力を得て、1年生が水田に入り、苗を手で植えました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%b9%b4%e7%94%9f%e8%be%b2%e6%a5%ad%e4%bd%93%e9%a8%93/",
+        "label": "農業体験（１年生）",
+        "published": "2021-04-26"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101856380.pdf",
+        "label": "保護者会広報誌『すずか』第104号",
+        "published": "2021-07-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-first-midterm",
+    "year": 2021,
+    "start": "2021-05-19",
+    "end": "2021-05-22",
+    "title": "1学期中間考査",
+    "description": "入学後初めての定期考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/1%e5%ad%a6%e6%9c%9f%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88/",
+        "label": "1学期中間考査スタート",
+        "published": "2021-05-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-first-saturday",
+    "year": 2021,
+    "start": "2021-06-12",
+    "end": "",
+    "title": "初めての土曜授業",
+    "description": "1年生が入学後初めて土曜授業を受けました。",
+    "note": "感染症対策のため、予定されていた公開授業は取りやめ、一般公開なしの3限授業になりました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%9c%9f%e6%9b%9c%e6%8e%88%e6%a5%ad/",
+        "label": "土曜授業",
+        "published": "2021-06-14"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-suzu6-cup",
+    "year": 2021,
+    "start": "2021-07-13",
+    "end": "",
+    "title": "鈴6カップ（前期課程）",
+    "description": "1〜3年生がスポーツとゲームにクラス対抗で取り組みました。",
+    "note": "従来の球技大会にあたる学期末行事です。後期課程は別日に実施されました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b46%e3%82%ab%e3%83%83%e3%83%97/",
+        "label": "鈴6カップ",
+        "published": "2021-07-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101227048.pdf",
+        "label": "保護者会広報誌『すずか』第105号",
+        "published": "2021-12-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-first-term-closing",
+    "year": 2021,
+    "start": "2021-07-20",
+    "end": "",
+    "title": "1学期終業式",
+    "description": "各教室で校長の話や夏休みの過ごし方についての話を放送で聴きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e7%b5%82%e6%a5%ad%e5%bc%8f/",
+        "label": "１学期終業式",
+        "published": "2021-07-20"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%a4%8f%e4%bc%91%e3%81%bf%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88/",
+        "label": "夏休みスタート",
+        "published": "2021-07-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-summer-closure",
+    "year": 2021,
+    "start": "2021-08-23",
+    "end": "2021-08-31",
+    "title": "夏休み中の学校閉鎖",
+    "description": "新型コロナウイルスの感染拡大を受け、学校が夏休み中の登校を制限しました。夏期講座、部活動、鈴青祭の準備が中止となりました。",
+    "note": "8月中の当初の措置です。9月以降も学校閉鎖とオンライン授業などの対応が続きました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%918%e6%9c%88%e4%b8%ad%e3%81%ae%e6%96%b0%e5%9e%8b%e3%82%b3%e3%83%ad%e3%83%8a%e6%84%9f%e6%9f%93%e7%97%87%e5%af%be%e5%bf%9c%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88/",
+        "label": "【重要】本校の8月中の新型コロナ感染症対応について（生徒・保護者の皆さまへ）",
+        "published": "2021-08-20"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e4%bb%8a%e5%be%8c%ef%bc%8891%e4%bb%a5%e9%99%8d%ef%bc%89%e3%81%ae%e5%af%be%e5%bf%9c%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%94%9f%e5%be%92%e3%83%bb/",
+        "label": "【重要】今後（9/1以降）の対応について（生徒・保護者）",
+        "published": "2021-08-26"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-second-term-opening",
+    "year": 2021,
+    "start": "2021-09-01",
+    "end": "2021-09-03",
+    "title": "2学期の始業・分散登校",
+    "description": "2学期は学年別の分散登校とオンラインホームルームで始まりました。登校時にはオンライン学習の準備や課題の配付が行われました。",
+    "note": "期間は学校全体の分散登校・オンラインホームルームの期間です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%92%e5%ad%a6%e6%9c%9f%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88/",
+        "label": "２学期スタート",
+        "published": "2021-09-01"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%88%86%e6%95%a3%e7%99%bb%e6%a0%a1%e3%82%92%e5%ae%9f%e6%96%bd%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "分散登校を実施しました",
+        "published": "2021-09-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-online-classes",
+    "year": 2021,
+    "start": "2021-09-06",
+    "end": "2021-09-24",
+    "title": "学校閉鎖中のオンライン授業",
+    "description": "オンライン授業が始まり、1年生は英語のクイズや、火山模型を使う理科の実験に画面越しで取り組みました。",
+    "note": "期間の途中には、配付された課題などによる在宅学習の日も設けられました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e6%8e%88%e6%a5%ad%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "オンライン授業が始まりました",
+        "published": "2021-09-06"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%b9%b4%e7%94%9f%e3%80%80%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e5%ae%9f%e9%a8%93%e5%ae%a4/",
+        "label": "１年生 オンライン実験室",
+        "published": "2021-09-13"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%b7%8a%e6%80%a5%e4%ba%8b%e6%85%8b%e5%ae%a3%e8%a8%80%e5%bb%b6%e9%95%b7%e3%81%ab%e9%96%a2%e3%82%8f%e3%82%8b%e5%ad%a6%e6%a0%a1%e5%af%be%e5%bf%9c%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%94%9f/",
+        "label": "緊急事態宣言延長に関わる学校対応について（生徒・保護者）",
+        "published": "2021-09-09"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e6%8e%88%e6%a5%ad%e3%81%ae%e6%a7%98%e5%ad%90-%ef%bd%9e%e5%ae%9f%e6%8a%80%e7%b7%a8%ef%bd%9e/",
+        "label": "オンライン授業の様子 ～実技編～",
+        "published": "2021-09-24"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-sports-day-cancellation",
+    "year": 2021,
+    "start": "2021-09-09",
+    "end": "",
+    "title": "鈴青祭 体育の部の中止発表",
+    "description": "緊急事態宣言の延長に伴い、学校は鈴青祭の体育の部を中止すると発表しました。",
+    "note": "日付は中止の発表日です。その後、当時の6年生だけを対象とした屋内行事は実施されました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%b7%8a%e6%80%a5%e4%ba%8b%e6%85%8b%e5%ae%a3%e8%a8%80%e5%bb%b6%e9%95%b7%e3%81%ab%e9%96%a2%e3%82%8f%e3%82%8b%e5%ad%a6%e6%a0%a1%e5%af%be%e5%bf%9c%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%94%9f/",
+        "label": "緊急事態宣言延長に関わる学校対応について（生徒・保護者）",
+        "published": "2021-09-09"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-2/",
+        "label": "保護者会役員会報告",
+        "published": "2021-10-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-classroom-return",
+    "year": 2021,
+    "start": "2021-09-30",
+    "end": "",
+    "title": "全学年の対面授業再開",
+    "description": "分散登校やオンライン学習を経て、全学年で対面授業が再開しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%af%be%e9%9d%a2%e6%8e%88%e6%a5%ad%e3%81%8c%e5%86%8d%e9%96%8b%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "対面授業が再開しました",
+        "published": "2021-09-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-culture-festival",
+    "year": 2021,
+    "start": "2021-10-11",
+    "end": "2021-10-12",
+    "title": "鈴青祭 文化の部「青春の鈴を鳴らせ」",
+    "description": "ダンス、漫才、劇などの発表が行われました。",
+    "note": "9月の学校閉鎖で延期され、一般公開を行わずに開催されました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%84%e3%82%88%e3%81%84%e3%82%88%e6%96%87%e5%8c%96%e7%a5%ad/",
+        "label": "いよいよ文化祭",
+        "published": "2021-10-08"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101227048.pdf#page=1",
+        "label": "保護者会広報誌『すずか』第105号",
+        "published": "2021-12-15"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-2/",
+        "label": "保護者会役員会報告",
+        "published": "2021-10-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-field-trip",
+    "year": 2021,
+    "start": "2021-11-12",
+    "end": "",
+    "title": "校外研修（1年生）",
+    "description": "1年生はトヨタ産業技術記念館を訪れました。",
+    "note": "感染症の影響で1学期から延期された校外研修です。1年生の行き先は保護者会広報誌で確認できます。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101516365.pdf#page=4",
+        "label": "保護者会広報誌『すずか』第106号",
+        "published": "2022-03-18"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%a0%a1%e5%a4%96%e7%a0%94%e4%bf%ae%e3%81%ab%e5%87%ba%e3%81%8b%e3%81%91%e3%81%a6%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "学校記事「校外研修に出かけてきました」（延期の経緯・5年生の記録）",
+        "published": "2021-11-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-orange-live",
+    "year": 2021,
+    "start": "2021-12-17",
+    "end": "",
+    "title": "オレンジ オンライン生LIVE配信",
+    "description": "保護者会研修部の企画で、三重住みます芸人のオレンジによるライブを各教室で視聴しました。",
+    "note": "感染症対策として、教室へのオンライン配信で行われました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101516365.pdf#page=6",
+        "label": "保護者会広報誌『すずか』第106号",
+        "published": "2022-03-18"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-4/",
+        "label": "保護者会役員会報告",
+        "published": "2022-01-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-museum-visit",
+    "year": 2021,
+    "start": "2021-12-20",
+    "end": "",
+    "title": "芸術鑑賞会 ～MieMu～（1年生）",
+    "description": "1年生が三重県総合博物館（MieMu）を訪れ、展示を見学しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101516365.pdf#page=6",
+        "label": "保護者会広報誌『すずか』第106号",
+        "published": "2022-03-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-second-term-closing",
+    "year": 2021,
+    "start": "2021-12-23",
+    "end": "",
+    "title": "2学期終業式",
+    "description": "冬休みを前に、各教室で放送を聴く形式で終業式が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%92%e5%ad%a6%e6%9c%9f%e7%b5%82%e6%a5%ad%e5%bc%8f-2/",
+        "label": "２学期終業式",
+        "published": "2021-12-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-pink-shirt",
+    "year": 2021,
+    "start": "2022-02-21",
+    "end": "2022-02-25",
+    "title": "ピンクシャツ運動",
+    "description": "いじめ反対の意思を示す活動として、生徒会と有志が作ったピンクの花を西館に飾りました。期間中は昼の放送でも人権について話がありました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101516365.pdf#page=1",
+        "label": "保護者会広報誌『すずか』第106号",
+        "published": "2022-03-18"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e6%9c%8823%e6%97%a5%e3%81%af%e3%81%84%e3%81%98%e3%82%81%e5%8f%8d%e5%af%be%e3%81%ae%e6%97%a5/",
+        "label": "2月23日はいじめ反対の日",
+        "published": "2022-02-22"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%94%e3%83%b3%e3%82%af%e3%82%b7%e3%83%a3%e3%83%84%e9%81%8b%e5%8b%95%e3%81%ab%e5%90%91%e3%81%91%e3%81%a6/",
+        "label": "ピンクシャツ運動に向けて",
+        "published": "2022-02-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-annual-exams",
+    "year": 2021,
+    "start": "2022-03-08",
+    "end": "2022-03-12",
+    "title": "学年末考査",
+    "description": "1年間の学習を締めくくる定期考査が始まりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%ad%a6%e5%b9%b4%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-4/",
+        "label": "学年末考査が始まりました",
+        "published": "2022-03-08"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-6/",
+        "label": "保護者会役員会報告（学年末考査の終了を報告）",
+        "published": "2022-03-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-stationery-donation",
+    "year": 2021,
+    "start": "2022-03-25",
+    "end": "",
+    "title": "生徒会の文房具収集・寄付",
+    "description": "生徒会が全校に協力を呼びかけて文房具を集め、3月25日に代表が里山学院へ届けました。",
+    "note": "日付は寄付した日です。収集の開始日は確認できませんでした。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%96%87%e6%88%bf%e5%85%b7%e3%82%92%e9%9b%86%e3%82%81%e3%81%a6%e3%81%84%e3%81%be%e3%81%99/",
+        "label": "文房具を集めています",
+        "published": "2022-02-28"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%98%a8%e5%b9%b4%e5%ba%a6%e3%80%81%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a-%e6%96%87%e6%88%bf%e5%85%b7%e5%af%84%e4%bb%98%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "label": "昨年度、後期生徒会 文房具寄付について",
+        "published": "2022-04-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-anniversary-aerial",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "創立35周年記念 ドローン空撮",
+    "description": "全校生徒が青い画用紙を掲げ、「SUZUKA６」の人文字を作り、ドローンで撮影しました。",
+    "note": "公式記事の記述は掲載日より前の実施を示していますが、撮影日は確認できませんでした。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%b5%e7%ab%8b35%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5%ef%bd%9e%e3%83%89%e3%83%ad%e3%83%bc%e3%83%b3%e7%a9%ba%e6%92%ae%ef%bd%9e/",
+        "label": "創立35周年記念～ドローン空撮～",
+        "published": "2021-11-04"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/R320220707-1.pdf#page=6",
+        "label": "令和3年度 学校評価（記念動画の実績）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-charity-fundraiser",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "1年生の募金活動",
+    "description": "戦争で困難な状況にある人を支援するため、1年生が募金活動を行いました。",
+    "note": "3月16日の役員会で活動が報告されました。募金の実施日と、寄付の完了は確認できませんでした。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-6/",
+        "label": "第10回保護者会役員会報告（資料参照）",
+        "published": "2022-03-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-first-second-year-meeting",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "1・2年生交流会",
+    "description": "2年生が言葉遊びなどを企画し、ゲームを通して1年生と交流しました。",
+    "note": "例年4月に行う交流は感染症の影響で見送られ、その後に開かれました。実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e3%83%bb%ef%bc%92%e5%b9%b4%e7%94%9f%e4%ba%a4%e6%b5%81%e4%bc%9a/",
+        "label": "１・２年生交流会",
+        "published": "2021-06-04"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-human-rights",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "人権講話（1年生）",
+    "description": "1年生がLCホールで外部講師からインターネットと人権についての話を聴きました。",
+    "note": "学校記事に実施日の明記はありません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%b9%b4%e4%ba%ba%e6%a8%a9%e8%ac%9b%e8%a9%b1/",
+        "label": "人権講話(1年生)",
+        "published": "2021-05-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-marathon-cancellation",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "マラソン大会の中止",
+    "description": "12月には体育で近くの河川敷を走る練習が始まりましたが、当年度のマラソン大会は中止となりました。",
+    "note": "中止を決めた日やその理由は、参照資料に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20220628101516365.pdf#page=1",
+        "label": "保護者会広報誌『すずか』第106号",
+        "published": "2022-03-18"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%8c%81%e4%b9%85%e8%b5%b0%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "持久走が始まりました",
+        "published": "2021-12-16"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-new-term",
+    "year": 2022,
+    "start": "2022-04",
+    "end": "",
+    "title": "新年度の始まり",
+    "description": "2年生に進級し、新年度が始まりました。各学年で学年集会、クラス写真の撮影、ホームルームなどが行われました。",
+    "note": "4月8日が始業式と案内されました。始業式自体の実施報告は確認できなかったため、年譜では新学期の開始を月単位で記録しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%85%8c%e3%81%9f%e3%81%a0%e3%81%97%e3%81%84%e6%96%b0%e5%b9%b4%e5%ba%a6-2/",
+        "label": "慌ただしい新年度",
+        "published": "2022-04-11"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%a1%9c%e3%81%8c%e3%81%8a%e5%87%ba%e8%bf%8e%e3%81%88/",
+        "label": "学校記事「桜がお出迎え」（始業式の告知）",
+        "published": "2022-04-06"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-spring-election",
+    "year": 2022,
+    "start": "2022-04",
+    "end": "",
+    "title": "前期生徒会役員立会演説会",
+    "description": "候補者が別室からオンラインで演説し、各教室のスクリーンに映して視聴しました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "生徒会役員立会演説会が行われました",
+        "published": "2022-04-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-spring-evacuation",
+    "year": 2022,
+    "start": "2022-04",
+    "end": "",
+    "title": "新学期の避難訓練",
+    "description": "新年度の教室からの避難経路と、災害時の避難場所を確認しました。",
+    "note": "4月の新学期に行った訓練です。実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%81%bf%e9%9b%a3%e8%a8%93%e7%b7%b4%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "避難訓練を行いました",
+        "published": "2022-04-13"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-student-assembly",
+    "year": 2022,
+    "start": "2022-05-09",
+    "end": "",
+    "title": "生徒総会",
+    "description": "7限目の生徒総会で、生徒会長が活動方針を示し、各委員長が年間目標や活動計画を発表しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e7%b7%8f%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "生徒総会が行われました",
+        "published": "2022-05-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-first-midterm",
+    "year": 2022,
+    "start": "2022-05-18",
+    "end": "2022-05-21",
+    "title": "1学期中間考査",
+    "description": "新年度最初の定期考査が始まりました。",
+    "note": "終了日は、開始日の記事が示す残り3日間から記録しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e5%a7%8b%e3%81%be%e3%82%8b%ef%bc%81/",
+        "label": "中間考査始まる！",
+        "published": "2022-05-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-sports-festival",
+    "year": 2022,
+    "start": "2022-06",
+    "end": "",
+    "title": "鈴青祭 体育の部",
+    "description": "AGF鈴鹿陸上競技場で開催されました。学年をまたぐ6チームに分かれ、競技やチームごとのパフォーマンスを行いました。",
+    "note": "6月3日の開催が予告されました。開催報告に実施日の記載がないため、月単位で記録しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%80%90%e9%88%b4%e9%9d%92%e7%a5%ad%ef%bd%9e%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%ef%bd%9e%e3%80%91%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%e3%80%82/",
+        "label": "【鈴青祭～体育の部～】が行われました。",
+        "published": "2022-06-13"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8-%e5%89%8d%e6%97%a5/",
+        "label": "鈴青祭体育の部 前日",
+        "published": "2022-06-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-school-cleanup",
+    "year": 2022,
+    "start": "2022-06-18",
+    "end": "",
+    "title": "第7回 鈴6発見デー（美化活動）",
+    "description": "保護者会の美化活動が3年ぶりに開かれ、生徒・保護者・教員の参加者が校内を清掃しました。",
+    "note": "記事では生徒の参加が確認できますが、参加者の学年は記載されていません。学校全体に関わる活動として記録しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%ef%bc%89%e7%ac%ac7%e5%9b%9e%e3%80%8e%e9%88%b46%e7%99%ba%e8%a6%8b%e3%83%87%e3%83%bc%e3%80%8f%ef%bc%88%e7%be%8e%e5%8c%96%e6%b4%bb%e5%8b%95%ef%bc%89/",
+        "label": "【保護者会】第7回『鈴6発見デー』（美化活動）",
+        "published": "2022-07-04"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-first-final",
+    "year": 2022,
+    "start": "2022-06-30",
+    "end": "2022-07-05",
+    "title": "1学期期末考査",
+    "description": "1学期の期末考査が5日間行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88-2/",
+        "label": "１学期期末考査スタート",
+        "published": "2022-06-30"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%a4%8f%e4%bc%91%e3%81%bf%e3%81%ab%e5%90%91%e3%81%91%e3%81%a6%ef%bc%81/",
+        "label": "学校記事「夏休みに向けて！」（考査終了翌日）",
+        "published": "2022-07-06"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-culture-festival",
+    "year": 2022,
+    "start": "2022-09-17",
+    "end": "",
+    "title": "鈴青祭 文化の部（2年生「Nakaji Carnival」）",
+    "description": "文化の部の2日目に、2年生が西館2階で「Nakaji Carnival」を行いました。4組の教室では、来場者が4種類のゲームを楽しめる企画を運営しました。",
+    "note": "日付は2年生の企画を行った日です。感染拡大を受け、小学生と保護者を対象としたオープンキャンパスは中止されました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2nd-grade-students-hold-nakaji-carnival-at-the-school-festival-by-koushi-uchida-2nd-grade-class-4-sgss-member/",
+        "label": "SGSS公式記事（2年生のNakaji Carnival）",
+        "published": "2022-09-27"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e3%83%bb%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e5%b0%8f%e5%ad%a6%e7%94%9f%e5%af%be%e8%b1%a1%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3/",
+        "label": "小学生向けオープンキャンパス中止のお知らせ",
+        "published": "2022-08-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-all-school-arts",
+    "year": 2022,
+    "start": "2022-11-02",
+    "end": "",
+    "title": "全校芸術鑑賞",
+    "description": "1〜6年生が名古屋四季劇場で劇団四季のミュージカル『キャッツ』を鑑賞しました。",
+    "note": "感染防止対策を取りながら実施されました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%a8%e6%a0%a1%e8%8a%b8%e8%a1%93%e9%91%91%e8%b3%9e/",
+        "label": "全校芸術鑑賞",
+        "published": "2022-11-04"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/suzuka-secondary-school-goes-to-art-appreciation-event-by-rio-ishii-4th-grade-class-4-sgss-member/",
+        "label": "SGSS公式記事（全校芸術鑑賞）",
+        "published": "2022-11-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-clothing-for-refugees",
+    "year": 2022,
+    "start": "2022-11-24",
+    "end": "",
+    "title": "「届けよう、服のチカラ」プロジェクト（2年生）",
+    "description": "2年生が平和学習の一環で、難民支援のための子ども服を集めました。地域の小学校・保育園・施設や保護者の協力を得て8,000着以上を集め、11月24日に発送しました。",
+    "note": "日付は発送日です。8月の記事でも回収の取り組みが紹介されています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%b1%8a%e3%81%91%e3%82%88%e3%81%86%e3%80%81%e6%9c%8d%e3%81%ae%e3%83%81%e3%82%ab%e3%83%a9%e3%83%97%e3%83%ad%e3%82%b8%e3%82%a7%e3%82%af%e3%83%88/",
+        "label": "”届けよう、服のチカラ”プロジェクト",
+        "published": "2022-12-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%9b%a3%e6%b0%91%e6%94%af%e6%8f%b4%e3%81%ae%e7%82%ba%e3%81%ae%e5%ad%90%e4%be%9b%e6%9c%8d%e3%81%ae%e5%9b%9e%e5%8f%8e%e3%82%92%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%84%e3%81%be%e3%81%99/",
+        "label": "難民支援の為の子供服の回収を行っています",
+        "published": "2022-08-19"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c4%e5%b9%b4%e5%ba%a6%e7%ac%ac5%e5%9b%9e%e5%bd%b9%e5%93%a1%e4%bc%9a-%e4%bc%9a%e5%93%a1%e5%a0%b1%e5%91%8a/",
+        "label": "第5回保護者会役員会 会員報告",
+        "published": "2022-11-24"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-second-final",
+    "year": 2022,
+    "start": "2022-12-02",
+    "end": "2022-12-07",
+    "title": "2学期期末考査",
+    "description": "2学期の期末考査が始まり、12月7日までの日程が案内されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "2学期期末考査がはじまりました",
+        "published": "2022-12-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-choir-contest",
+    "year": 2022,
+    "start": "2022-12-16",
+    "end": "",
+    "title": "合唱コンクール",
+    "description": "3年ぶりに合唱コンクールが開かれ、クラスごとに発表しました。発表後には、卒業生の津軽三味線奏者による演奏と吹奏楽部の演奏がありました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%90%88%e5%94%b1%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "合唱コンクールが行われました！",
+        "published": "2022-12-16"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%90%88%e5%94%b1%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%e2%91%a1/",
+        "label": "合唱コンクールが行われました！②",
+        "published": "2022-12-21"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c4%e5%b9%b4%e5%ba%a6%e7%ac%ac5%e5%9b%9e%e5%bd%b9%e5%93%a1%e4%bc%9a-%e4%bc%9a%e5%93%a1%e5%a0%b1%e5%91%8a/",
+        "label": "第5回保護者会役員会 会員報告（会場の案内）",
+        "published": "2022-11-24"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-winter-classes",
+    "year": 2022,
+    "start": "2022-12-26",
+    "end": "2022-12-28",
+    "title": "冬期講座",
+    "description": "12月26日から28日まで、各学年で冬期講座が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%86%ac%e6%9c%9f%e8%ac%9b%e5%ba%a7/",
+        "label": "冬期講座",
+        "published": "2022-12-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-snow-closure",
+    "year": 2022,
+    "start": "2023-01-25",
+    "end": "2023-01-26",
+    "title": "大雪による休校・始業時刻の変更",
+    "description": "寒波と大雪の影響で、1月25日は終日休校になりました。翌26日は3限目から授業が始まりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%8d%81%e5%b9%b4%e3%81%ab%e4%b8%80%e5%ba%a6%e7%b4%9a%e3%81%ae%e6%9c%80%e5%bc%b7%e5%af%92%e6%b3%a2%e3%81%a7%e3%81%97%e3%81%9f/",
+        "label": "十年に一度級の最強寒波でした",
+        "published": "2023-01-26"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-year-end-exams",
+    "year": 2022,
+    "start": "2023-03-03",
+    "end": "2023-03-08",
+    "title": "学年末考査",
+    "description": "年度を締めくくる学年末考査が始まり、3月8日までの日程が案内されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%ad%a6%e5%b9%b4%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-5/",
+        "label": "学年末考査が始まりました",
+        "published": "2023-03-03"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-year-end-cleanup",
+    "year": 2022,
+    "start": "2023-03-22",
+    "end": "",
+    "title": "年度最後の大掃除",
+    "description": "年度最後の大掃除を行い、次の年度を迎える教室の準備を進めました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%ac%a1%e5%b9%b4%e5%ba%a6%e3%81%ab%e5%90%91%e3%81%91%e3%81%a6/",
+        "label": "次年度に向けて",
+        "published": "2023-03-22"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-autumn-election",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "後期生徒会役員立会演説会",
+    "description": "候補者が別室から演説し、各教室ではオンラインで演説を視聴しました。",
+    "note": "記事本文に実施日は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "後期生徒会立会演説が行われました",
+        "published": "2022-09-26"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-autumn-evacuation",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "避難訓練・防災学習",
+    "description": "天候のためグラウンドへの避難は行わず、教室で避難経路を確認し、ワークシートで災害時の行動を学びました。",
+    "note": "記事本文に実施日は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%81%bf%e9%9b%a3%e8%a8%93%e7%b7%b4%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "避難訓練が行われました",
+        "published": "2022-09-05"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-lifesaving-training",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "救命法講習（2年生）",
+    "description": "2年生を対象に、消防団員の指導による救命法講習が行われました。",
+    "note": "令和4年度の学校自己評価で実施を確認しました。実施日は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20230519.pdf#page=2",
+        "label": "令和4年度 鈴鹿中等教育学校 目標・重点行動計画 自己評価"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-marathon-cancellation",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "マラソン大会の中止",
+    "description": "体育で河川敷を走る練習が行われましたが、2月に予定されていたマラソン大会は中止になりました。",
+    "note": "中止を決めた日や理由は、参照資料から確認できませんでした。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e7%ac%ac%ef%bc%98%e5%9b%9e%e5%bd%b9%e5%93%a1%e4%bc%9a%e3%80%80%e4%bc%9a%e5%93%a1%e5%a0%b1%e5%91%8a/",
+        "label": "第8回保護者会役員会 会員報告（中止の記録）",
+        "published": "2023-02-19"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%8c%81%e4%b9%85%e8%b5%b0%e3%81%ae%e6%a7%98%e5%ad%90/",
+        "label": "持久走の様子",
+        "published": "2023-01-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-pink-shirt",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "ピンクシャツ運動",
+    "description": "いじめ反対を伝えるピンクシャツ運動が、生徒会の協力のもと行われました。",
+    "note": "令和4年度の学校自己評価で実施を確認しました。実施日や期間は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20230519.pdf#page=1",
+        "label": "令和4年度 鈴鹿中等教育学校 目標・重点行動計画 自己評価"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-spring-election",
+    "year": 2023,
+    "start": "2023-04",
+    "end": "",
+    "title": "前期生徒会役員立会演説会・投票",
+    "description": "3〜5年生の候補者が、オンラインで全校生に向けて演説し、投票が行われました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e5%80%99%e8%a3%9c%e3%81%ae%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e3%81%a8%e6%8a%95%e7%a5%a8%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "生徒会役員候補の立会演説と投票を行いました",
+        "published": "2023-04-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-new-term",
+    "year": 2023,
+    "start": "2023-04-10",
+    "end": "",
+    "title": "1学期始業式・離着任式・対面式",
+    "description": "オンラインで新年度の式が行われました。対面式では、新入生代表のあいさつに続き、各学年の代表クラスが新入生にメッセージを送りました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%96%b0%e5%ad%a6%e6%9c%9f%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "新学期が始まりました！",
+        "published": "2023-04-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-student-assembly",
+    "year": 2023,
+    "start": "2023-05",
+    "end": "",
+    "title": "生徒総会",
+    "description": "放送で全校生に生徒会の活動方針と予算、各専門委員会の活動計画が伝えられました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e7%b7%8f%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "生徒総会が行われました",
+        "published": "2023-05-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-first-midterm",
+    "year": 2023,
+    "start": "2023-05-17",
+    "end": "2023-05-20",
+    "title": "1学期中間考査",
+    "description": "年度最初の定期考査が4日間にわたって行われました。",
+    "note": "開始記事にある4日間の日程と、最終日は土曜日との案内を照合しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "中間考査が始まりました",
+        "published": "2023-05-17"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%a8%98%e5%bf%b5%e3%81%99%e3%81%b9%e3%81%8d%e7%ac%ac%ef%bc%91%e5%9b%9e%e7%9b%ae/",
+        "label": "考査後の答案返却",
+        "published": "2023-05-22"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-sports-festival",
+    "year": 2023,
+    "start": "2023-06-09",
+    "end": "",
+    "title": "鈴青祭 体育の部",
+    "description": "四日市の競技場で開催され、1〜6年生が縦割りのチームで競技やパフォーマンスに取り組みました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%ef%bd%9e%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%ef%bd%9e/",
+        "label": "体育の部の開催報告",
+        "published": "2023-06-09"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%96%e5%b9%b4%e7%94%9f%ef%bc%89%e9%88%b4%e9%9d%92%e7%a5%ad%ef%bd%9e%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%ef%bd%9e%e3%81%ab%e5%90%91%e3%81%91%e3%81%a6/",
+        "label": "開催日とチーム編成の案内",
+        "published": "2023-06-02"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-10/",
+        "label": "保護者会報告（開催会場）",
+        "published": "2023-06-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-campus-cleanup",
+    "year": 2023,
+    "start": "2023-06-24",
+    "end": "",
+    "title": "鈴６発見ディ",
+    "description": "生徒・保護者・教員の有志が校内を清掃しました。参加者は全体で100人を超えました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%ef%bc%96%e7%99%ba%e8%a6%8b%e3%83%87%e3%82%a3/",
+        "label": "校内清掃の報告",
+        "published": "2023-06-26"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-11/",
+        "label": "保護者会報告（実施日）",
+        "published": "2023-07-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-class-representatives",
+    "year": 2023,
+    "start": "2023-07-03",
+    "end": "",
+    "title": "生徒議会専門委員会",
+    "description": "1〜3年生の各クラスの室長・副室長が集まり、クラスの話し合いで意見を出しやすくする方法を学年ごとに考え、発表しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e8%ad%b0%e4%bc%9a%e5%b0%82%e9%96%80%e5%a7%94%e5%93%a1%e4%bc%9a%e3%81%8c%e9%96%8b%e5%82%ac%e3%81%95%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "生徒議会専門委員会が開催されました",
+        "published": "2023-07-04"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-jemun",
+    "year": 2023,
+    "start": "2023-07-15",
+    "end": "2023-07-17",
+    "title": "日本英語模擬国連（JEMUN2023）",
+    "description": "3年生の有志6人が近畿大学の大会に参加しました。英語で参加者とやり取りしながらグッズの販売や弁当の配布を手伝い、高校生・大学生の議論を見学しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%93%e5%b9%b4%e7%94%9f%ef%bc%89%e8%8b%b1%e8%aa%9e%e6%a8%a1%e6%93%ac%e5%9b%bd%e9%80%a3jemun2023%e3%81%b8%e3%81%ae%e5%8f%82%e5%8a%a0/",
+        "label": "（３年生）英語模擬国連JEMUN2023への参加",
+        "published": "2023-07-22"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-autumn-election",
+    "year": 2023,
+    "start": "2023-09",
+    "end": "",
+    "title": "後期生徒会役員立会演説会",
+    "description": "生徒会役員の交代に向けた立会演説会が行われました。3年生からも立候補がありました。",
+    "note": "公式記事で確認できる時期は9月最終週です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "後期生徒会役員立会演説会を行いました",
+        "published": "2023-09-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-second-term",
+    "year": 2023,
+    "start": "2023-09-01",
+    "end": "",
+    "title": "2学期始業式",
+    "description": "各教室でオンラインの始業式を行い、学校長や生徒会長の話を聞きました。式の後に学力推移調査などが行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%92%e5%ad%a6%e6%9c%9f%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f%e3%80%82/",
+        "label": "２学期が始まりました。",
+        "published": "2023-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-culture-festival",
+    "year": 2023,
+    "start": "2023-09-15",
+    "end": "2023-09-16",
+    "title": "鈴青祭 文化の部",
+    "description": "初日はイスのサンケイホール、2日目は学校で開催されました。3年生は校内でディベートやボッチャ、劇などの企画を行いました。",
+    "note": "感染症対策による開催時の制限を設けない形での開催は4年ぶりでした。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e3%83%bb%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%ef%bc%88%e3%81%9d%e3%81%ae%ef%bc%91%ef%bc%89/",
+        "label": "文化の部（1日目の企画）",
+        "published": "2023-09-20"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e3%83%bb%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%e3%80%82%ef%bc%88%e3%81%9d%e3%81%ae%ef%bc%91%ef%bc%89/",
+        "label": "文化の部（2日目の企画）",
+        "published": "2023-09-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-singapore-malaysia",
+    "year": 2023,
+    "start": "2023-10-01",
+    "end": "2023-10-04",
+    "title": "3年生 シンガポール・マレーシア語学研修",
+    "description": "3年生がシンガポールへ出発しました。研修ではマレーシアにも足を延ばし、現地の学校との交流や、シナラン村でのホームビジットを行いました。",
+    "note": "学校記事によると、コロナ禍を経て4年ぶりに実施されました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%94%e5%b9%b4%e3%81%b6%e3%82%8a%e3%81%ab%ef%bc%81/",
+        "label": "研修旅行の出発",
+        "published": "2023-10-02"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/3%e5%b9%b4%e7%94%9f%e3%82%b7%e3%83%b3%e3%82%ac%e3%83%9d%e3%83%bc%e3%83%ab%e8%aa%9e%e5%ad%a6%e7%a0%94%e4%bf%ae%e6%83%85%e5%a0%b12/",
+        "label": "語学研修2日目の活動",
+        "published": "2023-10-03"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-13/",
+        "label": "保護者会報告（実施期間）",
+        "published": "2023-10-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-second-midterm",
+    "year": 2023,
+    "start": "2023-10-18",
+    "end": "2023-10-21",
+    "title": "2学期中間考査",
+    "description": "2学期の中間考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "中間考査がはじまりました",
+        "published": "2023-10-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-joint-evacuation",
+    "year": 2023,
+    "start": "2023-10-31",
+    "end": "",
+    "title": "中高合同避難訓練",
+    "description": "1限目に鈴鹿高等学校と同時に、事前予告なしで避難訓練を行いました。訓練後には防災備蓄品の説明もありました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%ab%98%e5%90%88%e5%90%8c%e9%81%bf%e9%9b%a3%e8%a8%93%e7%b7%b4/",
+        "label": "中高合同避難訓練",
+        "published": "2023-11-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-second-final",
+    "year": 2023,
+    "start": "2023-12-05",
+    "end": "2023-12-09",
+    "title": "2学期期末考査",
+    "description": "2学期の期末考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-4/",
+        "label": "2学期期末考査がはじまりました",
+        "published": "2023-12-05"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-december-field-study",
+    "year": 2023,
+    "start": "2023-12-11",
+    "end": "",
+    "title": "校外研修",
+    "description": "1・3・4・5年生を対象とした校外研修が行われました。",
+    "note": "確認できたのは日付と対象学年です。3年生の行き先や活動内容は資料に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-15/",
+        "label": "保護者会報告（12月の学校行事）",
+        "published": "2024-01-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-choral-contest",
+    "year": 2023,
+    "start": "2023-12-15",
+    "end": "",
+    "title": "合唱コンクール",
+    "description": "各クラスが出場する合唱コンクールが行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-16/",
+        "label": "保護者会報告（合唱コンクールの実施と撮影日）",
+        "published": "2024-01-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-third-term",
+    "year": 2023,
+    "start": "2024-01-10",
+    "end": "",
+    "title": "3学期始業式",
+    "description": "各教室をオンラインでつなぎ、3学期の始業式を行いました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac3%e5%ad%a6%e6%9c%9f%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f%e3%80%82%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%81%ae%e6%a7%98%e5%ad%90/",
+        "label": "第3学期がはじまりました。始業式の様子",
+        "published": "2024-01-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-marathon",
+    "year": 2023,
+    "start": "2024-02-06",
+    "end": "",
+    "title": "マラソン大会",
+    "description": "1〜5年生が鈴鹿サーキットの国際レーシングコースを走りました。距離は男子5.8km、女子4.4kmでした。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%9e%e3%83%a9%e3%82%bd%e3%83%b3%e5%a4%a7%e4%bc%9a-3/",
+        "label": "マラソン大会 鈴鹿サーキット",
+        "published": "2024-02-06"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-year-final",
+    "year": 2023,
+    "start": "2024-03-06",
+    "end": "2024-03-09",
+    "title": "学年末考査",
+    "description": "1年を締めくくる学年末考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%ad%a6%e5%b9%b4%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "学年末考査がはじまりました",
+        "published": "2024-03-06"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-disaster-learning",
+    "year": 2023,
+    "start": "2024-03-11",
+    "end": "",
+    "title": "防災学習",
+    "description": "東日本大震災から13年の日に、地震の危険や、自分の命を守るための備えについて学びました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%98%b2%e7%81%bd%e5%ad%a6%e7%bf%92%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "防災学習を行いました",
+        "published": "2024-03-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-speech-contest",
+    "year": 2023,
+    "start": "",
+    "end": "",
+    "title": "前期課程生徒スピーチコンテスト",
+    "description": "クラス予選を経た前期課程の各学年代表が、スピーチを発表しました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%8d%e6%9c%9f%e8%aa%b2%e7%a8%8b%e7%94%9f%e5%be%92%e3%82%b9%e3%83%94%e3%83%bc%e3%83%81%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88/",
+        "label": "前期課程生徒スピーチコンテスト",
+        "published": "2024-02-26"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-tokimeki-recognition",
+    "year": 2023,
+    "start": "",
+    "end": "",
+    "title": "ときめきサポート認定式",
+    "description": "3年生のグループから、本の交換、模擬国連、進路を考える体験、科学の体験教室の4企画が認定されました。",
+    "note": "認定式の実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%95%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e8%aa%8d%e5%ae%9a%e5%bc%8f/",
+        "label": "令和５年度ときめきサポート認定式",
+        "published": "2023-07-05"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-spring-student-council",
+    "year": 2024,
+    "start": "2024-04",
+    "end": "",
+    "title": "前期生徒会役員立会演説会・認証式",
+    "description": "前期の立会演説会は各教室で視聴するオンライン形式でした。新役員の認証式が行われ、鈴青祭の準備が始まりました。",
+    "note": "個々の実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%8d%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e8%aa%8d%e8%a8%bc%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "前期役員認証式の報告",
+        "published": "2024-04-19"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "秋の立会演説会の記事（前期の形式を振り返り）",
+        "published": "2024-09-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-new-term",
+    "year": 2024,
+    "start": "2024-04-08",
+    "end": "",
+    "title": "1学期始業式",
+    "description": "4年生に進級して後期課程が始まりました。始業式では1年生がLCホールに集まり、上級生は教室からオンラインで参加しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%96%b0%e5%b9%b4%e5%ba%a6%e3%81%8c%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "新年度がスタートしました！",
+        "published": "2024-04-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-spring-disaster-learning",
+    "year": 2024,
+    "start": "2024-04-22",
+    "end": "",
+    "title": "防災教育",
+    "description": "7限目に、教室で地震発生時に取る行動や避難経路を確認しました。",
+    "note": "天候の影響で、実際に避難する訓練は行われませんでした。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%98%b2%e7%81%bd%e6%95%99%e8%82%b2%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "防災教育を行いました",
+        "published": "2024-04-22"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-first-midterm",
+    "year": 2024,
+    "start": "2024-05-14",
+    "end": "2024-05-17",
+    "title": "1学期中間考査",
+    "description": "年度最初の定期考査が4日間にわたって行われました。",
+    "note": "開始報告の4日間の日程と、終了後の報告を照合しました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "考査開始の報告",
+        "published": "2024-05-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/1%e5%ad%a6%e6%9c%9f%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%81%8c%e7%b5%82%e3%82%8f%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "考査終了の報告",
+        "published": "2024-05-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-shono-cleanup",
+    "year": 2024,
+    "start": "2024-05-26",
+    "end": "",
+    "title": "庄野地区の清掃活動",
+    "description": "4年生の有志が、通学や学校生活で身近な庄野地区の清掃に参加しました。",
+    "note": "保護者会報告は日付と曜日が一致しないため、実施日は学園の事業報告書に従いました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%94%e5%b9%b4%e7%94%9f%ef%bc%89%e6%b8%85%e6%8e%83%e6%b4%bb%e5%8b%95%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "（４年生）清掃活動に参加しました",
+        "published": "2024-05-27"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2024/jigyo-houkoku.pdf#page=15",
+        "label": "学園の令和6年度事業報告書（清掃活動の実施日）"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-21/",
+        "label": "保護者会報告（4年生の参加）",
+        "published": "2024-06-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-student-assembly",
+    "year": 2024,
+    "start": "2024-05-27",
+    "end": "",
+    "title": "生徒総会",
+    "description": "各専門委員会の活動計画案、生徒会執行部の活動方針案と予算案が示されました。総会後には鈴青祭のテーマとテーマソングが披露されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e7%b7%8f%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "生徒総会を行いました",
+        "published": "2024-05-27"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-open-classes",
+    "year": 2024,
+    "start": "2024-06-08",
+    "end": "",
+    "title": "公開授業・進路講話",
+    "description": "2・3限目に全学年の授業を公開し、4限目にはベルホールで進路講話が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%ac%e9%96%8b%e6%8e%88%e6%a5%ad%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "公開授業が行われました",
+        "published": "2024-06-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-sports-festival",
+    "year": 2024,
+    "start": "2024-06-14",
+    "end": "",
+    "title": "鈴青祭 体育の部",
+    "description": "四日市市の中央緑地公園で、縦割りの6チームが短距離走や綱引き、リレーなどで競いました。4〜6年生は6年生が振り付けを考えたダンスを披露しました。",
+    "note": "この年は、運営に関わる実行委員を初めて募集しました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "体育の部の開催報告",
+        "published": "2024-06-17"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/suzuka-secondary-school-sports-festival-2024-by-sawa-muraoka-5th-grade-class-2/",
+        "label": "種目と学年別パフォーマンス",
+        "published": "2024-06-18"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%e3%81%ab%e5%90%91%e3%81%91%e3%81%a6/",
+        "label": "実行委員会の準備",
+        "published": "2024-06-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-school-cleanup",
+    "year": 2024,
+    "start": "2024-06-22",
+    "end": "",
+    "title": "鈴６発見デー",
+    "description": "保護者会主催の校内清掃に生徒・保護者・教員が参加し、校舎の周辺や普段手が回りにくい箇所を清掃しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%88%e3%82%8a%e7%be%8e%e3%81%97%e3%81%8f%ef%bc%81/",
+        "label": "校内清掃の実施報告",
+        "published": "2024-06-24"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-21/",
+        "label": "保護者会報告（行事名）",
+        "published": "2024-06-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-jemun",
+    "year": 2024,
+    "start": "2024-07-13",
+    "end": "2024-07-15",
+    "title": "日本英語模擬国連（JEMUN2024）",
+    "description": "3〜5年生の有志が近畿大学の大会に参加しました。前年に運営ボランティアで参加した学年は4年生になり、国の代表として英語で議論するメンバーを送り出しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%8b%b1%e8%aa%9e%e6%a8%a1%e6%93%ac%e5%9b%bd%e9%80%a3%ef%bc%88jemun2024%ef%bc%89%e3%81%b8%e3%81%ae%e5%8f%82%e5%8a%a0/",
+        "label": "英語模擬国連（JEMUN2024）への参加",
+        "published": "2024-07-17"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/suzuka-secondary-school-students-participate-in-jemun-2024-by-eita-hamaguchi-5th-grade-class-4/",
+        "label": "大会に参加した生徒による英語記事",
+        "published": "2024-07-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-arena-renovation",
+    "year": 2024,
+    "start": "2024-09",
+    "end": "",
+    "title": "ベルアリーナ・サブアリーナへの空調設置",
+    "description": "7月の床の全面改修に続き、9月にベルアリーナとサブアリーナに空調が設置されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20250430.pdf#page=2",
+        "label": "学校の令和6年度自己評価（体育館の床改修と空調設置）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-second-term",
+    "year": 2024,
+    "start": "2024-09-02",
+    "end": "",
+    "title": "2学期始業式",
+    "description": "各教室をオンラインでつないで始業式を行い、2学期の生活について話を聞きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%92%e5%ad%a6%e6%9c%9f%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "２学期始業式が行われました",
+        "published": "2024-09-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-culture-festival",
+    "year": 2024,
+    "start": "2024-09-13",
+    "end": "2024-09-14",
+    "title": "鈴青祭 文化の部",
+    "description": "初日はイスのサンケイホール鈴鹿でダンスや劇などの舞台発表があり、2日目は校内で展示や食品の企画が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e3%83%bb%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "文化の部の行事記事",
+        "published": "2024-09-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-22/",
+        "label": "保護者会報告（両日の会場と撮影）",
+        "published": "2024-09-27"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-english-composition",
+    "year": 2024,
+    "start": "2024-09-21",
+    "end": "",
+    "title": "三重県高等学校英作文コンテスト",
+    "description": "4・5年生がチームを組み、四日市西高校の大会に参加しました。提示された物語の続きを英語で共同執筆しました。",
+    "note": "英作文は9月21日、表彰式は10月5日です。同日のスピーチ競技には公式記事では5年生が出場しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/sgss-members-participate-in-mie-prefectures-34th-annual-senior-high-school-english-speech-skit-and-composition-contest-by-koshi-uchida-4th-year-class-4/",
+        "label": "英作文の実施日と課題（参加生徒の記事）",
+        "published": "2024-10-15"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%89%e9%87%8d%e7%9c%8c%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e8%8b%b1%e8%aa%9e%e3%82%b9%e3%83%94%e3%83%bc%e3%83%81%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88%e3%83%bb%e8%8b%b1%e4%bd%9c%e6%96%87/",
+        "label": "4・5年生チームの参加報告",
+        "published": "2024-10-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-autumn-election",
+    "year": 2024,
+    "start": "2024-09-30",
+    "end": "",
+    "title": "後期生徒会役員立会演説会",
+    "description": "ベルアリーナに全校生徒が集まり、11人の候補者が演説しました。全校の前で行う対面形式は、オンライン開催を経て約4年半ぶりでした。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "後期生徒会役員立会演説会が行われました",
+        "published": "2024-09-30"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%9f%b7%e8%a1%8c%e9%83%a8%e3%81%8c%e5%a7%8b%e5%8b%95%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "後期役員の認証",
+        "published": "2024-10-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-second-midterm",
+    "year": 2024,
+    "start": "2024-10-15",
+    "end": "2024-10-18",
+    "title": "2学期中間考査",
+    "description": "2学期の中間考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "考査開始の報告",
+        "published": "2024-10-15"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-22/",
+        "label": "保護者会報告（考査日程）",
+        "published": "2024-09-27"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-joint-evacuation",
+    "year": 2024,
+    "start": "2024-11-05",
+    "end": "",
+    "title": "中高合同避難訓練",
+    "description": "鈴鹿高等学校と合同で地震を想定した避難訓練をしました。避難経路に加え、防災セットや非常用トイレの使い方も確認しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%81%bf%e9%9b%a3%e8%a8%93%e7%b7%b4%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "避難訓練を行いました",
+        "published": "2024-11-06"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-second-final",
+    "year": 2024,
+    "start": "2024-12-02",
+    "end": "2024-12-06",
+    "title": "2学期期末考査",
+    "description": "各学年の2学期を締めくくる定期考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%92%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "２学期期末考査がはじまりました",
+        "published": "2024-12-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-second-term-close",
+    "year": 2024,
+    "start": "2024-12-23",
+    "end": "",
+    "title": "2学期終業式",
+    "description": "校長と生活指導担当から話を聞き、2学期を締めくくりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e7%b5%82%e6%a5%ad%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "2学期終業式を行いました",
+        "published": "2024-12-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-third-term",
+    "year": 2024,
+    "start": "2025-01-08",
+    "end": "",
+    "title": "3学期始業式",
+    "description": "新年の始業式で、校長や生活指導担当から3学期の生活について話を聞きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/3%e5%ad%a6%e6%9c%9f%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "3学期始業式を行いました",
+        "published": "2025-01-08"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/6%e5%b9%b4%e7%94%9f%e3%83%bb%e5%87%ba%e9%99%a3%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "6年生の出陣式の記事（同日の始業式を確認）",
+        "published": "2025-01-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-marathon",
+    "year": 2024,
+    "start": "2025-02-10",
+    "end": "",
+    "title": "マラソン大会",
+    "description": "1〜5年生が四日市中央緑地公園のトリムコースを走りました。週末の雪がところどころに残る中、生徒同士で声を掛け合いました。",
+    "note": "前年度の鈴鹿サーキットから、会場が変わりました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%9e%e3%83%a9%e3%82%bd%e3%83%b3%e5%a4%a7%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "マラソン大会の開催報告",
+        "published": "2025-02-10"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-26/",
+        "label": "保護者会報告（会場とコース）",
+        "published": "2025-02-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-tokimeki-report",
+    "year": 2024,
+    "start": "2025-03-14",
+    "end": "",
+    "title": "ときめき・サポート報告会",
+    "description": "生徒の挑戦を支援する制度の報告会で、ブックトレードや模擬国連などの企画の代表が、活動を通じて学んだことを発表しました。4年生は年度内にこれらの企画に取り組みました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%83%bb%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e5%a0%b1%e5%91%8a%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "報告会の開催記事",
+        "published": "2025-03-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%96%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e8%aa%8d%e5%ae%9a%e5%bc%8f/",
+        "label": "年度初めの認定式",
+        "published": "2024-06-12"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzukah/wp-content/uploads/2024/06/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D%E3%83%BB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E4%B8%80%E8%A6%A7.pdf",
+        "label": "事務局の企画一覧（対象学年）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-class-match",
+    "year": 2024,
+    "start": "2025-03-18",
+    "end": "2025-03-19",
+    "title": "鈴６カップ",
+    "description": "2日間のクラスマッチで、ドッジボールやバスケットボール、卓球、UNO、人生ゲーム、大富豪を行いました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b46%e3%82%ab%e3%83%83%e3%83%97%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "鈴6カップを行いました",
+        "published": "2025-03-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-year-close",
+    "year": 2024,
+    "start": "2025-03-21",
+    "end": "",
+    "title": "修了式",
+    "description": "校長からの話と鈴６カップの表彰があり、4年生の年度を締めくくりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%ae%e4%ba%86%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "修了式を行いました",
+        "published": "2025-03-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-australia-exchange",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "オーストラリア姉妹校研修",
+    "description": "4・5年生の希望者向けに、オーストラリアの姉妹校での研修が行われました。",
+    "note": "実施報告に研修の日程は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2024/jigyo-houkoku.pdf#page=19",
+        "label": "学園の令和6年度事業報告書（海外研修の実施）"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-21/",
+        "label": "保護者会報告（対象学年）",
+        "published": "2024-06-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-canada-exchange",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "カナダ提携校研修",
+    "description": "4年生の希望者がカナダの提携校で学びました。帰国後は2年生の集会で、日本とカナダの違いや現地の学校生活について伝えました。",
+    "note": "出発・帰国日と体験発表の実施日は、実施報告に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2024/jigyo-houkoku.pdf#page=19",
+        "label": "学園の令和6年度事業報告書（海外研修の実施）"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%92%e5%b9%b4%e7%94%9f%ef%bc%89%e5%9b%bd%e9%9a%9b%e4%ba%a4%e6%b5%81%e4%bd%93%e9%a8%93%e7%99%ba%e8%a1%a8/",
+        "label": "4年生による国際交流体験発表",
+        "published": "2025-03-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-career-exploration",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "夢ナビLIVE・オープンキャンパス",
+    "description": "4年生は進路を考える活動として、大学のオープンキャンパスに参加しました。学年のほぼ全員が夢ナビLIVEにも参加しました。",
+    "note": "オープンキャンパスの日程は海外研修と重なり、参加できなかった生徒もいました。実施日は資料に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/20250430.pdf#page=4",
+        "label": "学校の令和6年度自己評価（4学年の進路・課外活動）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-cebu-english",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "セブ島集中英語研修",
+    "description": "4・5年生の希望者向けに、フィリピン・セブ島で集中英語研修が行われました。",
+    "note": "実施報告に研修の日程は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2024/jigyo-houkoku.pdf#page=19",
+        "label": "学園の令和6年度事業報告書（海外研修の実施）"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-21/",
+        "label": "保護者会報告（対象学年）",
+        "published": "2024-06-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-choral-contest",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "合唱コンクール",
+    "description": "前期課程と後期課程の生徒が出場する合唱コンクールが行われました。",
+    "note": "保護者会報告に実施日や会場は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-25/",
+        "label": "保護者会報告（開催を確認）",
+        "published": "2025-01-27"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-human-rights-forum-7",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "第7回いじめ防止人権フォーラム",
+    "description": "1・4・5年生の参加者が学年を越えて集まり、自分の経験を紹介しながら意見を交わしました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%84%e3%81%98%e3%82%81%e9%98%b2%e6%ad%a2%e4%ba%ba%e6%a8%a9%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "いじめ防止人権フォーラムを行いました",
+        "published": "2024-07-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-human-rights-forum-8",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "第8回いじめ防止人権フォーラム",
+    "description": "1〜5年生の生徒が集まり、子どもの権利条約やいじめを防ぐためにできることについて意見を交わしました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%84%e3%81%98%e3%82%81%e9%98%b2%e6%ad%a2%e4%ba%ba%e6%a8%a9%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "いじめ防止人権フォーラムを行いました",
+        "published": "2024-12-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-pink-shirts",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "ピンクシャツ運動",
+    "description": "いじめに反対する意思を示すピンクシャツ運動に学校全体で取り組みました。",
+    "note": "実施期間は事業報告書に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2024/jigyo-houkoku.pdf#page=19",
+        "label": "学園の令和6年度事業報告書（いじめ防止の取組）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-career-class",
+    "year": 2025,
+    "start": "2025-04",
+    "end": "",
+    "title": "新クラスでの進路学習",
+    "description": "5年生の新しいクラスで、自分の将来を考える進路学習に取り組みました。4月14日からは通常の7限授業が始まりました。",
+    "note": "進路学習の実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%e6%96%b0%e3%82%af%e3%83%a9%e3%82%b9%e3%81%a7%e3%81%ae%e9%80%b2%e8%b7%af%e5%ad%a6%e7%bf%92/",
+        "label": "5年生の進路学習",
+        "published": "2025-04-10"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%e5%b9%b3%e5%b8%b87%e9%99%90%e6%8e%88%e6%a5%ad%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "通常授業の開始",
+        "published": "2025-04-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-spring-election",
+    "year": 2025,
+    "start": "2025-04",
+    "end": "",
+    "title": "前期生徒会役員選挙・認証式",
+    "description": "前期生徒会役員の立会演説会をオンラインで行いました。選ばれた7人は校長から認証状を受け取りました。",
+    "note": "選挙と認証式の実施日は各記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%8d%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e9%81%b8%e6%8c%99%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "立会演説会と選挙",
+        "published": "2025-04-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%aa%8d%e8%a8%bc%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "前期役員の認証式",
+        "published": "2025-04-16"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-new-term",
+    "year": 2025,
+    "start": "2025-04-08",
+    "end": "",
+    "title": "1学期始業式・対面式",
+    "description": "5年生に進級し、新年度が始まりました。始業式に続く生徒会主催のオンライン対面式では、各学年から新入生に歓迎のメッセージを送りました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%96%b0%e5%85%a5%e7%94%9f%e3%82%92%e8%bf%8e%e3%81%88%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "新入生を迎えました！",
+        "published": "2025-04-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-spring-evacuation",
+    "year": 2025,
+    "start": "2025-04-10",
+    "end": "",
+    "title": "地震を想定した避難訓練",
+    "description": "6限目に、教室にいるときに地震が起きた場合を想定し、避難経路を確認して実際に避難しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%81%bf%e9%9b%a3%e8%a8%93%e7%b7%b4%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "避難訓練を行いました",
+        "published": "2025-04-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-student-committees",
+    "year": 2025,
+    "start": "2025-04-21",
+    "end": "",
+    "title": "前期生徒議会・専門委員会",
+    "description": "1〜6年生の生徒が集まり、生徒議会と7つの専門委員会で前期の活動が始まりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e4%bc%9a%e6%b4%bb%e5%8b%95%e9%96%8b%e5%a7%8b%ef%bc%81/",
+        "label": "生徒会活動開始！",
+        "published": "2025-04-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-shono-cleanup",
+    "year": 2025,
+    "start": "2025-05",
+    "end": "",
+    "title": "庄野地区の清掃活動",
+    "description": "1〜5年生の有志が集まり、普段の通学路や学校周辺を清掃しました。",
+    "note": "事業報告書に記載の日付が学校の実施報告の掲載日より後のため、確認できる月のみ記録しました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%ba%84%e9%87%8e%e5%9c%b0%e5%8c%ba%e6%b8%85%e6%8e%83%e6%b4%bb%e5%8b%95%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "学校の参加報告",
+        "published": "2025-05-26"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2025/jigyo-houkoku.pdf#page=19",
+        "label": "学園の令和7年度事業報告書（地域清掃）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-theater",
+    "year": 2025,
+    "start": "2025-05-29",
+    "end": "",
+    "title": "全校芸術鑑賞",
+    "description": "全校で劇団四季のミュージカル『ゴースト＆レディ』を観劇しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%a8%e6%a0%a1%e8%8a%b8%e8%a1%93%e9%91%91%e8%b3%9e%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "全校芸術鑑賞に行ってきました",
+        "published": "2025-06-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-campus-cleanup",
+    "year": 2025,
+    "start": "2025-06",
+    "end": "",
+    "title": "鈴６発見Day",
+    "description": "保護者会が主催し、生徒と保護者の有志が校舎の内外を清掃しました。",
+    "note": "開催報告では、実施日は6月の土曜日との記載です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%ef%bc%96%e7%99%ba%e8%a6%8bday%e9%96%8b%e5%82%ac%ef%bc%81/",
+        "label": "鈴６発見Day開催！",
+        "published": "2025-06-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-sports-festival-practice",
+    "year": 2025,
+    "start": "2025-06",
+    "end": "",
+    "title": "鈴青祭 体育の部に向けた練習",
+    "description": "後期課程では、6年生が考案したダンスを4・5年生が教わり、チームの応援パフォーマンスに向けて練習しました。",
+    "note": "体育の部本番は6月13日と案内されました。公開資料で確認できた練習を記録しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%e3%81%ae%e7%b7%b4%e7%bf%92%e5%be%8c%e6%9c%9f%e8%aa%b2%e7%a8%8b/",
+        "label": "後期課程の練習と開催予定",
+        "published": "2025-06-11"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-28/",
+        "label": "保護者会報告（開催予定日と会場）",
+        "published": "2025-04-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-theme-study",
+    "year": 2025,
+    "start": "2025-06",
+    "end": "",
+    "title": "5年生 テーマスタディ発表会",
+    "description": "各自でテーマを決め、仮説と検証の方法を考え、スライドにまとめて発表しました。筋力の増加速度や、鉄道の窓口が減少する理由など、題材はさまざまでした。",
+    "note": "実施月は資料で確認できますが、日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%ef%bd%94%ef%bd%93%e3%83%86%e3%83%bc%e3%83%9e%e3%82%b9%e3%82%bf%e3%83%87%e3%82%a3%e3%81%ae%e7%99%ba%e8%a1%a8%e4%bc%9a/",
+        "label": "5年生の発表会の報告",
+        "published": "2025-06-11"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/r7-1.pdf#page=4",
+        "label": "学校の令和7年度自己評価（5学年の探究活動）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-open-classes",
+    "year": 2025,
+    "start": "2025-06-07",
+    "end": "",
+    "title": "公開授業・進路講話",
+    "description": "午前の2・3限目に全学年の授業を公開し、4限目にはベルホールで進路講話が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%ac%e9%96%8b%e6%8e%88%e6%a5%ad%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "公開授業が行われました",
+        "published": "2025-06-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-first-term-close",
+    "year": 2025,
+    "start": "2025-07-18",
+    "end": "",
+    "title": "1学期終業式",
+    "description": "校長から1学期の振り返りと夏休みの過ごし方について話を聞きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e7%b5%82%e6%a5%ad%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "１学期終業式を行いました",
+        "published": "2025-07-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-second-term",
+    "year": 2025,
+    "start": "2025-09-01",
+    "end": "",
+    "title": "2学期始業式",
+    "description": "各教室をオンラインでつなぎ、夏休み中の生徒の活動や、2学期の学校生活について話を聞きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%92%e5%ad%a6%e6%9c%9f%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "２学期始業式が行われました",
+        "published": "2025-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-typhoon-closure",
+    "year": 2025,
+    "start": "2025-09-05",
+    "end": "",
+    "title": "台風の影響による休校",
+    "description": "台風に伴う大雨や交通機関への影響が見込まれ、学校は当日の休校を決めました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/?s=%EF%BC%99%E6%9C%88%EF%BC%95%E6%97%A5%EF%BC%88%E9%87%91%EF%BC%89%E3%81%AE%E6%8E%88%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+        "label": "学園公式検索に残る休校告知「９月５日（金）の授業について」",
+        "published": "2025-09-05"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-culture-festival",
+    "year": 2025,
+    "start": "2025-09-12",
+    "end": "2025-09-13",
+    "title": "鈴青祭 文化の部",
+    "description": "初日の舞台発表はイスのサンケイホール鈴鹿で行われました。2日目は校内で、4・5年生の有志による企画、前期課程の学年企画、部活動の展示や体験などが行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e3%83%bb%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "鈴青祭・文化の部が行われました",
+        "published": "2025-09-16"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-science-olympiad-mie",
+    "year": 2025,
+    "start": "2025-10-19",
+    "end": "",
+    "title": "三重県高等学校科学オリンピック大会",
+    "description": "5年生5人と4年生3人がチームを組み、鈴鹿医療科学大学で筆記・実技競技に臨みました。学校として初優勝し、科学の甲子園全国大会への出場が決まりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%97%e5%b9%b4%e5%ba%a6%e4%b8%89%e9%87%8d%e7%9c%8c%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%a7%91%e5%ad%a6%e3%82%aa%e3%83%aa%e3%83%b3%e3%83%94%e3%83%83%e3%82%af%e5%a4%a7%e4%bc%9a/",
+        "label": "5年生と4年生の参加・結果",
+        "published": "2025-10-23"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%97%e5%b9%b4%e5%ba%a6%e4%b8%89%e9%87%8d%e7%9c%8c%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%a7%91%e5%ad%a6%e3%82%aa%e3%83%aa%e3%83%b3%e3%83%94%e3%83%83%e3%82%af%e5%a4%a7%e4%bc%9a-2/",
+        "label": "会場と初優勝の報告",
+        "published": "2025-11-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-five-subject-mock-exam",
+    "year": 2025,
+    "start": "2025-11-01",
+    "end": "",
+    "title": "5年生 初めての5教科模試",
+    "description": "これまでの英語・数学・国語の3教科に理科と社会が加わり、学年で5教科の模擬試験に臨みました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%ef%bc%95%e6%95%99%e7%a7%91%e6%a8%a1%e8%a9%a6%e3%82%92%e5%8f%97%e9%a8%93%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "（５年生）５教科模試を受験しました",
+        "published": "2025-11-04"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-english-symposium",
+    "year": 2025,
+    "start": "2025-11-11",
+    "end": "",
+    "title": "英語公開授業・シンポジウム",
+    "description": "英語教育に携わる来校者の前で、5年生が「論理・表現Ⅱ」の英語ディベートを行いました。授業見学後にはシンポジウムが開かれました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%80%8c%e8%8b%b1%e8%aa%9e%e5%85%ac%e9%96%8b%e6%8e%88%e6%a5%ad%e3%83%bb%e3%82%b7%e3%83%b3%e3%83%9d%e3%82%b8%e3%82%a6%e3%83%a0%e3%80%8d%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "「英語公開授業・シンポジウム」を開催しました。",
+        "published": "2025-11-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/r7-1.pdf#page=1",
+        "label": "学校の令和7年度自己評価（英語公開授業の振り返り）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-choral-contest",
+    "year": 2025,
+    "start": "2025-12-12",
+    "end": "",
+    "title": "合唱コンクール",
+    "description": "イスのサンケイホールで1〜5年生が学年順に発表しました。5年生は10月から練習を重ね、在学中最後の合唱コンクールでクラスごとに異なる曲を歌いました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%90%88%e5%94%b1%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "合唱コンクールの開催報告と曲目",
+        "published": "2025-12-12"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%e5%90%88%e5%94%b1%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e3%81%ae%e7%b7%b4%e7%bf%92/",
+        "label": "5年生の練習開始",
+        "published": "2025-10-31"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%e5%90%88%e5%94%b1%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e3%81%ae%e7%b7%b4%e7%bf%92-2/",
+        "label": "5年生の放課後練習",
+        "published": "2025-11-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-winter-uniform-trial",
+    "year": 2025,
+    "start": "2026-01",
+    "end": "",
+    "title": "通学時の防寒具ルール見直しの試行",
+    "description": "後期生徒会が、前期課程でも登下校時に指定外の防寒具を使えるよう学校に提案し、1月から試行が始まりました。",
+    "note": "正式な適用は2026年度からです。",
+    "articles": [
+      {
+        "url": "https://note.com/suzuka6/n/n17fa0cad8ced",
+        "label": "学校の公式note（後期生徒会の取組）",
+        "published": "2026-04-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2025/jigyo-houkoku.pdf#page=24",
+        "label": "学園の令和7年度事業報告書（生徒会の要望とルール変更）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-third-term",
+    "year": 2025,
+    "start": "2026-01-08",
+    "end": "",
+    "title": "3学期始業式・科学の甲子園壮行会",
+    "description": "校長と生徒会執行部の話を聞いた後、科学の甲子園全国大会に向かう代表チームの壮行会がありました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/3%e5%ad%a6%e6%9c%9f%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "始業式と壮行会の報告",
+        "published": "2026-01-08"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%886%e5%b9%b4%e7%94%9f%ef%bc%89%e5%87%ba%e9%99%a3%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "同日のできごと（始業式後の出陣式）",
+        "published": "2026-01-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-pink-shirts",
+    "year": 2025,
+    "start": "2026-02-02",
+    "end": "2026-02-20",
+    "title": "ピンクシャツ運動",
+    "description": "生徒会と人権委員会が、いじめに反対する意思を示すため、ピンク色のものを身に着けるよう全校に呼びかけました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%94%e3%83%b3%e3%82%af%e3%82%b7%e3%83%a3%e3%83%84%e9%81%8b%e5%8b%95%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "ピンクシャツ運動を行いました",
+        "published": "2026-02-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-marathon",
+    "year": 2025,
+    "start": "2026-02-10",
+    "end": "",
+    "title": "マラソン大会",
+    "description": "鈴鹿サーキットの国際レーシングコースで走りました。走り終えた生徒同士が互いをたたえ、完走を喜びました。",
+    "note": "前年度の四日市中央緑地公園から、会場が鈴鹿サーキットに戻りました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%9e%e3%83%a9%e3%82%bd%e3%83%b3%e5%a4%a7%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "マラソン大会を行いました",
+        "published": "2026-02-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-class-match",
+    "year": 2025,
+    "start": "2026-03",
+    "end": "",
+    "title": "鈴６カップ",
+    "description": "年度末に生徒会企画のクラスマッチが行われ、修了式で表彰がありました。",
+    "note": "3月18日からと案内されました。事後報告に実施期間は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%8a%e5%b9%b4%e5%ba%a6%e6%9c%80%e5%be%8c%e3%81%ae%e6%8e%88%e6%a5%ad%e3%81%8c%e7%b5%82%e3%82%8f%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "開始の案内",
+        "published": "2026-03-17"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ba%a6%e4%bf%ae%e4%ba%86%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "修了式での表彰",
+        "published": "2026-03-23"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6-%E5%BE%8C%E6%9C%9F%E7%94%9F%E5%BE%92%E4%BC%9A%E5%BD%B9%E5%93%A1%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%80%81%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/",
+        "label": "後期生徒会による行事運営の振り返り",
+        "published": "2026-04-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-earthquake-silence",
+    "year": 2025,
+    "start": "2026-03-11",
+    "end": "",
+    "title": "東日本大震災から15年 全校での黙とう",
+    "description": "震災発生から15年を迎えた日に、発生時刻の14時46分に全校生徒と教職員が黙とうしました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%a8%e6%a0%a1%e3%81%a7%e3%81%ae%e9%bb%99%e3%81%a8%e3%81%86%e3%80%811%e3%83%bb3%e5%b9%b4%e7%94%9f%e5%90%88%e5%90%8c%e3%80%8c%e9%98%b2%e7%81%bd%e5%ad%a6%e7%bf%92%e3%80%8d/",
+        "label": "全校黙とうの実施報告",
+        "published": "2026-03-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-tokimeki-report",
+    "year": 2025,
+    "start": "2026-03-16",
+    "end": "",
+    "title": "ときめきサポート報告会",
+    "description": "5年生の有志が関わった特進新聞、防災、ブックトレード、地域やマラソン大会でのボランティアなど、各企画が成果を報告しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e5%a0%b1%e5%91%8a%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "報告会の開催と実施企画",
+        "published": "2026-03-17"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%97%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e8%aa%8d%e5%ae%9a%e5%bc%8f/",
+        "label": "認定式",
+        "published": "2025-06-27"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/%E3%81%93%E3%81%A1%E3%82%89-10.pdf",
+        "label": "認定企画一覧（対象学年）"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/wp-content/themes/temp01_05/zaimu/2025/jigyo-houkoku.pdf#page=22",
+        "label": "学園の令和7年度事業報告書（5学年の学校紹介新聞）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-science-koshien",
+    "year": 2025,
+    "start": "2026-03-20",
+    "end": "2026-03-23",
+    "title": "科学の甲子園 全国大会",
+    "description": "県大会を勝ち抜いた学校チームが三重県代表として、茨城県つくば市で行われた全国大会に初出場し、筆記競技や実技競技に臨みました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%E7%AC%AC15%E5%9B%9E%E7%A7%91%E5%AD%A6%E3%81%AE%E7%94%B2%E5%AD%90%E5%9C%92%E5%85%A8%E5%9B%BD%E5%A4%A7%E4%BC%9A/",
+        "label": "学校の全国大会参加報告",
+        "published": "2026-04-22"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%97%e5%b9%b4%e5%ba%a6%e4%b8%89%e9%87%8d%e7%9c%8c%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%a7%91%e5%ad%a6%e3%82%aa%e3%83%aa%e3%83%b3%e3%83%94%e3%83%83%e3%82%af%e5%a4%a7%e4%bc%9a/",
+        "label": "県大会のチーム構成",
+        "published": "2025-10-23"
+      },
+      {
+        "url": "https://koushien.jst.go.jp/koushien/report/2026/index.html",
+        "label": "主催者の大会実施報告"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-year-close",
+    "year": 2025,
+    "start": "2026-03-23",
+    "end": "",
+    "title": "修了式",
+    "description": "校長の話と鈴６カップの表彰があり、5年生の年度を締めくくりました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ba%a6%e4%bf%ae%e4%ba%86%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "令和7年度修了式を行いました",
+        "published": "2026-03-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-career-guidance",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "5年生 志望理由書と進路講演",
+    "description": "志望大学への理解を深めるための講演があり、5年生は全員が志望理由書を書く取組を経験しました。",
+    "note": "実施日は資料に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/r7-1.pdf#page=4",
+        "label": "学校の令和7年度自己評価（5学年の進路指導）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-learning-habits",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "5年生 学習習慣を考える学年集会",
+    "description": "スタディサポートの結果を使い、授業の受け方や家庭での学習を振り返り、学習習慣のつくり方を考えました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%e5%ad%a6%e5%b9%b4%e9%9b%86%e4%bc%9a/",
+        "label": "（５年生）学年集会",
+        "published": "2025-05-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-student-assembly",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "生徒総会",
+    "description": "全校生徒がアリーナに集まり、前年度の決算、今年度の生徒会の活動方針や予算案、専門委員会の活動について聞きました。",
+    "note": "実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e7%b7%8f%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "生徒総会を行いました",
+        "published": "2025-05-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-theme-study-selection",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "テーマスタディ 優秀者による学年内発表",
+    "description": "テーマスタディで研究に取り組んだ生徒のうち、優秀者が5年生に向けて発表しました。",
+    "note": "実施日は資料に明記されていません。3年生の見学は当初の計画にありましたが、学年内での発表となりました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/r7-1.pdf#page=4",
+        "label": "学校の令和7年度自己評価（5学年の学年内発表）"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/r7-1.pdf#page=1",
+        "label": "学校の令和7年度自己評価（研究発表の振り返り）"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-new-classroom",
+    "year": 2026,
+    "start": "2026-04",
+    "end": "",
+    "title": "6年生 進路棟へ教室を移動",
+    "description": "5期生は、3年間過ごした本館校舎を離れ、6年生が学ぶ進路棟に移りました。新学年を迎えて最初の学年通信も配られました。",
+    "note": "教室を移した日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://note.com/suzuka6/n/n555a4d0787f1",
+        "label": "学校公式note（5期生の進路棟でのスタート）",
+        "published": "2026-04-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-winter-uniform-rule",
+    "year": 2026,
+    "start": "2026-04",
+    "end": "",
+    "title": "通学時の防寒具ルールが正式に変更",
+    "description": "前年度の生徒会の提案と試行を経て、前期課程の生徒も登下校時に指定外の防寒具を着用できるようになりました。",
+    "note": "公式記事は2026年度からの適用と伝えています。",
+    "articles": [
+      {
+        "url": "https://note.com/suzuka6/n/n17fa0cad8ced",
+        "label": "学校公式note（生徒会の提案と正式決定）",
+        "published": "2026-04-14"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-new-term",
+    "year": 2026,
+    "start": "2026-04-08",
+    "end": "",
+    "title": "1学期始業式・対面式",
+    "description": "6年生に進級し、最終学年が始まりました。始業式では校長の話を聞き、オンラインの対面式では各学年の代表クラスが新入生に歓迎のメッセージを送りました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e5%a7%8b%e6%a5%ad%e5%bc%8f%e3%83%bb%e5%af%be%e9%9d%a2%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "令和8年度始業式・対面式を行いました",
+        "published": "2026-04-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-spring-election",
+    "year": 2026,
+    "start": "2026-04-20",
+    "end": "",
+    "title": "前期生徒会立会演説会",
+    "description": "7限目に行われた立会演説会で、候補者が学校生活や行事についてそれぞれの考えを伝えました。生徒は各教室からオンラインで聞きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%8d%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a%e3%82%92%e5%ae%9f%e6%96%bd%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "前期生徒会立会演説会を実施しました",
+        "published": "2026-04-20"
+      },
+      {
+        "url": "https://note.com/suzuka6/n/nd2ae4807c546",
+        "label": "学校公式note（候補者の提案）",
+        "published": "2026-04-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-kiyomizu-excursion",
+    "year": 2026,
+    "start": "2026-04-21",
+    "end": "",
+    "title": "6年生 遠足（京都・清水方面）",
+    "description": "各学年が行き先に分かれて遠足に出発しました。6年生の行き先は京都の清水方面でした。",
+    "note": "学校記事は出発時の報告です。6年生の現地での行程は公開記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%81%a0%e8%b6%b3%e3%81%ab%e5%87%ba%e7%99%ba%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "遠足の出発と学年別の行き先",
+        "published": "2026-04-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-student-assembly",
+    "year": 2026,
+    "start": "2026-05-11",
+    "end": "",
+    "title": "生徒総会",
+    "description": "7限目に全校生徒が体育館に集まり、生徒会や各専門委員会から活動計画や予算案について説明を聞きました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e7%b7%8f%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "生徒総会を行いました",
+        "published": "2026-05-13"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-first-midterm",
+    "year": 2026,
+    "start": "2026-05-19",
+    "end": "2026-05-22",
+    "title": "1学期中間考査",
+    "description": "新年度最初の定期考査が4日間にわたって行われました。考査後の学年通信では、6年生に結果を分析して次の学習に生かすよう呼びかけました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb3%e6%97%a5%e7%9b%ae%e3%81%8c%e7%b5%82%e3%82%8f%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "考査3日目の報告",
+        "published": "2026-05-21"
+      },
+      {
+        "url": "https://note.com/suzuka6/n/n1076c1cfe757",
+        "label": "学校公式note（考査終了と6年生の学年通信）",
+        "published": "2026-05-27"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-student-newspaper",
+    "year": 2026,
+    "start": "2026-06",
+    "end": "",
+    "title": "英字新聞『THE SUZUKA TIMES』第7号発行",
+    "description": "生徒が取材・執筆・編集した英字新聞の第7号が発行されました。5期生も前年度の探究・行事を伝える記事を執筆しています。",
+    "note": "発行は6月に確認できました。紙面が扱う主な出来事は前年度（2025年度）のものです。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%80%8ethe-suzuka-times%e3%80%8f%e7%ac%ac%ef%bc%97%e5%8f%b7%e7%99%ba%e8%a1%8c%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "第7号の発行報告",
+        "published": "2026-06-23"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%8b%b1%e5%ad%97%e6%96%b0%e8%81%9e%ef%bc%88suzuka-times%ef%bc%89%e5%88%b6%e4%bd%9c%e3%81%ae%e5%8f%96%e3%82%8a%e7%b5%84%e3%81%bf%e3%81%8c%e4%bc%8a%e5%8b%a2%e6%96%b0%e8%81%9e%e3%81%ab%e6%8e%b2/",
+        "label": "伊勢新聞での紹介",
+        "published": "2026-07-15"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf",
+        "label": "英字新聞 第7号"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-typhoon-closure",
+    "year": 2026,
+    "start": "2026-06-03",
+    "end": "",
+    "title": "台風6号の影響による休校",
+    "description": "台風6号の接近に伴う暴風警報と鉄道の運行状況を受け、学校は当日の休校を決めました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/6%e6%9c%883%e6%97%a5%ef%bc%88%e6%b0%b4%ef%bc%89%e5%8f%b0%e9%a2%a86%e5%8f%b7%e3%81%ae%e5%bd%b1%e9%9f%bf%e3%81%ab%e4%bc%b4%e3%81%86%e4%bc%91%e6%a0%a1%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "label": "6月3日（水）台風6号の影響に伴う休校について",
+        "published": "2026-06-03"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-open-classes",
+    "year": 2026,
+    "start": "2026-06-06",
+    "end": "",
+    "title": "公開授業・進路講話",
+    "description": "年度最初の公開授業で全学年の2・3限目を公開し、4限目にはベルホールで進路講話が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%85%ac%e9%96%8b%e6%8e%88%e6%a5%ad%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "公開授業が行われました",
+        "published": "2026-06-08"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-sports-festival",
+    "year": 2026,
+    "start": "2026-06-11",
+    "end": "",
+    "title": "鈴青祭 体育の部",
+    "description": "例年の屋外競技場から会場を移し、初めて四日市ドームで開催されました。6年生は最後の体育祭で、縦割りチームのパフォーマンスや競技、応援を先頭で支えました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "鈴青祭・体育の部を行いました",
+        "published": "2026-06-17"
+      },
+      {
+        "url": "https://note.com/suzuka6/n/nad6c48848463",
+        "label": "学校公式note（新会場での体育の部と6年生の役割）",
+        "published": "2026-06-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-refresh-day",
+    "year": 2026,
+    "start": "2026-06-12",
+    "end": "",
+    "title": "体育祭翌日のリフレッシュデー",
+    "description": "鈴青祭体育の部の翌日、全校が休みになりました。この年度から、生徒と教職員が行事の後に休息を取るリフレッシュデーが設けられました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%9c%ac%e6%97%a5%e3%81%af%e3%83%aa%e3%83%95%e3%83%ac%e3%83%83%e3%82%b7%e3%83%a5%e3%83%87%e3%83%bc/",
+        "label": "本日はリフレッシュデー",
+        "published": "2026-06-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-campus-cleanup",
+    "year": 2026,
+    "start": "2026-06-20",
+    "end": "",
+    "title": "鈴６クリーンデー",
+    "description": "前年まで「鈴６発見デー」と呼ばれていた保護者会主催の清掃活動です。雨のため校舎内の清掃に切り替え、生徒・保護者・教員が100人以上参加しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%ef%bc%96%e3%82%af%e3%83%aa%e3%83%bc%e3%83%b3%e3%83%87%e3%83%bc%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "鈴６クリーンデーを開催しました",
+        "published": "2026-06-22"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-first-final",
+    "year": 2026,
+    "start": "2026-06-29",
+    "end": "2026-07-03",
+    "title": "1学期期末考査",
+    "description": "月曜日から金曜日までの5日間、1学期の期末考査が行われました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "考査開始と日程",
+        "published": "2026-06-29"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%82%82%e3%81%84%e3%82%88%e3%81%84%e3%82%88%e5%be%8c%e5%8d%8a%e6%88%a6%ef%bc%81/",
+        "label": "考査期間中の学校生活",
+        "published": "2026-07-01"
+      },
+      {
+        "url": "https://note.com/suzuka6/n/n358e65ace33e",
+        "label": "学校公式note（考査終了後の学年通信）",
+        "published": "2026-07-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-medical-career",
+    "year": 2026,
+    "start": "2026-07",
+    "end": "",
+    "title": "鈴６未来ナビ 医学部入試の講演と模擬面接",
+    "description": "医系専門予備校の講師から、医学部の入試動向や志望理由書・面接について話を聞きました。医学部を目指す6年生は模擬面接にも取り組み、5年生が見学しました。",
+    "note": "開催日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac%ef%bc%92%e5%9b%9e%e3%80%8c%e9%88%b46%e6%9c%aa%e6%9d%a5%e3%83%8a%e3%83%93%e3%80%8d%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "第２回「鈴6未来ナビ」を開催しました",
+        "published": "2026-07-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-summer-courses",
+    "year": 2026,
+    "start": "2026-07",
+    "end": "2026-08",
+    "title": "夏期講座と6年生の流しそうめん",
+    "description": "夏期講座が行われました。第1タームの終了時期には、6学年団の先生が校内で流しそうめんを開き、6年生は勉強の合間に仲間や先生と過ごしました。",
+    "note": "講座は7〜8月。流しそうめんの実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%a4%8f%e6%9c%9f%e8%ac%9b%e5%ba%a7-%e7%ac%ac1%e3%82%bf%e3%83%bc%e3%83%a0%e7%b5%82%e4%ba%86%ef%bc%81%e3%81%8a%e7%96%b2%e3%82%8c%e3%81%95%e3%81%be%e3%81%a7%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "夏期講座第1タームと6年生の行事",
+        "published": "2026-07-30"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%98%8e%e6%97%a5%e3%81%af%ef%bc%92%e5%ad%a6%e6%9c%9f%e5%a7%8b%e6%a5%ad%e5%bc%8f/",
+        "label": "夏期講座第2タームの終了",
+        "published": "2026-08-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-first-term-close",
+    "year": 2026,
+    "start": "2026-07-17",
+    "end": "",
+    "title": "1学期終業式",
+    "description": "暑さを考慮し、教室と情報メディア教育センターをオンラインでつないで終業式を行いました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e7%b5%82%e6%a5%ad%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "１学期終業式を行いました",
+        "published": "2026-07-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-teaching-practice",
+    "year": 2026,
+    "start": "2026-08-31",
+    "end": "2026-09-18",
+    "title": "卒業生7人が母校で教育実習",
+    "description": "卒業生7人が教育実習生として母校に戻り、在校生の授業を担当しました。",
+    "note": "実習期間は実習生によって異なります。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%95%99%e8%82%b2%e5%ae%9f%e7%bf%92%e7%94%9f%e3%81%ae%e3%81%bf%e3%81%aa%e3%81%95%e3%82%93%e3%81%8a%e7%96%b2%e3%82%8c%e6%a7%98%e3%81%a7%e3%81%97%e3%81%9f/",
+        "label": "教育実習の実施報告",
+        "published": "2026-09-25"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e3%81%8c%e5%a7%8b%e6%a5%ad%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "始業式での実習生の紹介",
+        "published": "2026-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-lunch-service",
+    "year": 2026,
+    "start": "2026-09-01",
+    "end": "",
+    "title": "昼食のお弁当注文サービスの切り替え",
+    "description": "新学期からお弁当の事業者が変わり、スマートフォンから日単位で注文できる「PECOFREE」が導入されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%8a%e5%bc%81%e5%bd%93%e6%b3%a8%e6%96%87%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%80%8cpecofree%ef%bc%88%e3%83%9a%e3%82%b3%e3%83%95%e3%83%aa%e3%83%bc%ef%bc%89%e3%80%8d%e3%82%92%e5%b0%8e%e5%85%a5/",
+        "label": "お弁当注文サービス「PECOFREE（ペコフリー）」を導入しました",
+        "published": "2026-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-second-term",
+    "year": 2026,
+    "start": "2026-09-01",
+    "end": "",
+    "title": "2学期始業式",
+    "description": "各教室を情報メディア教育センターとオンラインでつなぎ、夏の活動報告を聞きました。防災の日に合わせ、校長から防災についての話もありました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e3%81%8c%e5%a7%8b%e6%a5%ad%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "2学期が始業しました",
+        "published": "2026-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-culture-festival",
+    "year": 2026,
+    "start": "2026-09-11",
+    "end": "",
+    "title": "鈴青祭 文化の部",
+    "description": "イスのサンケイホール鈴鹿で行われた初日は、後期課程の生徒を中心に、ソーラン節、チアダンス、劇などを発表しました。6年生にとっては、学年全体で参加する最後の学校行事として紹介されました。",
+    "note": "翌9月12日も開催日として案内されました。実施日欄は日付が明記された初日の開催報告に基づきます。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad-%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%ef%bc%88%ef%bc%91%e6%97%a5%e7%9b%ae%ef%bc%89/",
+        "label": "初日の開催報告",
+        "published": "2026-09-11"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad-%e6%96%87%e5%8c%96%e3%81%ae%e9%83%a8%e3%80%81%e3%81%84%e3%82%88%e3%81%84%e3%82%88%e6%98%8e%e6%97%a5%ef%bc%81/",
+        "label": "前日案内（6年生と2日間の日程）",
+        "published": "2026-09-10"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f-10/",
+        "label": "保護者会報告（バザーの振り返り）",
+        "published": "2026-10-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-autumn-election",
+    "year": 2026,
+    "start": "2026-10",
+    "end": "",
+    "title": "後期生徒会立会演説会",
+    "description": "9人の候補者が、生徒の声を聞きながら日常や学校行事をどのように良くしていくか、自分の考えを伝えました。",
+    "note": "演説会の実施日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e7%ab%8b%e4%bc%9a%e6%bc%94%e8%aa%ac%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "後期生徒会立会演説会が行われました",
+        "published": "2026-10-06"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%89%8d%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e5%bd%b9%e5%93%a1%e3%81%ae%e3%81%bf%e3%81%aa%e3%81%95%e3%82%93%e3%80%81%e3%81%8a%e7%96%b2%e3%82%8c%e3%81%95%e3%81%be%e3%81%a7%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "前期役員の活動の振り返り",
+        "published": "2026-10-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-second-midterm",
+    "year": 2026,
+    "start": "2026-10-13",
+    "end": "",
+    "title": "2学期中間考査",
+    "description": "スポーツの日の連休明けから2学期の中間考査が始まりました。",
+    "note": "終了日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%ad%e9%96%93%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "中間考査がはじまりました",
+        "published": "2026-10-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-last-final",
+    "year": 2026,
+    "start": "2026-11-30",
+    "end": "",
+    "title": "2学期期末考査（6年生最後の定期考査）",
+    "description": "11月30日に始まった2学期の期末考査は、6年生にとって6年間で29回目、最後の定期考査でした。",
+    "note": "12月9日掲載の終了報告に最終日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%9c%ac%e6%97%a5%e3%82%88%e3%82%8a%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "考査開始の報告",
+        "published": "2026-11-30"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e7%b5%82%e4%ba%86%ef%bc%81%e6%ac%a1%e3%81%af%e5%90%88%e5%94%b1%e3%82%b3%e3%83%b3%e3%82%af%e3%83%bc%e3%83%ab%e3%81%b8%ef%bc%81/",
+        "label": "考査終了と6年生の振り返り",
+        "published": "2026-12-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-all-classes-begin",
+    "year": 2021,
+    "start": "2021-04-15",
+    "end": "",
+    "title": "全学年で授業開始",
+    "description": "新学期に合わせて学年ごとに始まっていた授業が、全学年でそろいました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%8e%88%e6%a5%ad%e3%81%8c%e5%a7%8b%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "授業が始まりました",
+        "published": "2021-04-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-school-health-checks",
+    "year": 2021,
+    "start": "2021-04",
+    "end": "",
+    "title": "新年度の身体測定・定例健診",
+    "description": "新学期に身体測定や視力検査が行われました。4月21日には心電図・X線健診も行われました。",
+    "note": "身体測定の学年別の日程と、心電図・X線健診の対象学年は記事から確認できません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%85%8c%e3%81%9f%e3%81%a0%e3%81%97%e3%81%84%e6%96%b0%e5%b9%b4%e5%ba%a6/",
+        "label": "慌ただしい新年度",
+        "published": "2021-04-09"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%ae%9a%e4%be%8b%e5%81%a5%e8%a8%ba%e3%81%ae%e6%97%a5%e3%80%85/",
+        "label": "定例健診の日々",
+        "published": "2021-04-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-student-council-committees",
+    "year": 2021,
+    "start": "2021-04",
+    "end": "",
+    "title": "年度初めの生徒議会・専門委員会",
+    "description": "1年生から6年生までが学年を越えて委員会を構成し、活動方針を話し合いました。",
+    "note": "4月の記事で実施が報告されています。日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e8%ad%b0%e4%bc%9a%e3%83%bb%e5%b0%82%e9%96%80%e5%a7%94%e5%93%a1%e4%bc%9a/",
+        "label": "生徒議会・専門委員会",
+        "published": "2021-04-22"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-covid-guidelines",
+    "year": 2021,
+    "start": "2021-04-22",
+    "end": "",
+    "title": "新型コロナウイルス感染症対策ガイドラインの公開",
+    "description": "学校は登校前の健康確認や、発熱などの症状がある場合の登校の扱いを案内しました。",
+    "note": "日付はガイドラインの公開日です。後日の記事にも黙食などの対策が記録されています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%96%b0%e5%9e%8b%e3%82%b3%e3%83%ad%e3%83%8a%e3%82%a6%e3%82%a4%e3%83%ab%e3%82%b9%e6%84%9f%e6%9f%93%e7%97%87%e5%af%be%e7%ad%96%e3%82%ac%e3%82%a4%e3%83%89%e3%83%a9%e3%82%a4%e3%83%b3/",
+        "label": "新型コロナウイルス感染症対策ガイドライン",
+        "published": "2021-04-22"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%98%bc%e9%a3%9f%e3%81%ae%e6%a7%98%e5%ad%90-2/",
+        "label": "昼食の様子",
+        "published": "2021-06-10"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%97%e3%81%a3%e3%81%8b%e3%82%8a%e6%84%9f%e6%9f%93%e7%97%87%e5%af%be%e7%ad%96%e3%82%92%e3%81%97%e3%82%88%e3%81%86%ef%bc%81/",
+        "label": "しっかり感染症対策をしよう！",
+        "published": "2022-01-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-speech-contest",
+    "year": 2021,
+    "start": "2021-05-26",
+    "end": "",
+    "title": "弁論大会",
+    "description": "保護者会の報告によると、発表を事前に録画する形式で弁論大会が行われました。",
+    "note": "出場・視聴した学年は資料に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a/",
+        "label": "保護者会役員会報告",
+        "published": "2021-08-04"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E7%AC%AC2%E5%9B%9E%E5%BD%B9%E5%93%A1%E4%BC%9A.pdf",
+        "label": "第2回保護者会役員会の資料",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-year-one-language-classes",
+    "year": 2021,
+    "start": "2021-06",
+    "end": "",
+    "title": "1年生の英語授業・医進特別講座",
+    "description": "英会話の授業では好きなことを伝えるゲームを行い、医進・選抜コースの特別講座では職業を英語で表す練習をしました。",
+    "note": "英会話の授業を撮影した日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%8b%b1%e8%aa%9e%e6%8e%88%e6%a5%ad%e3%81%a7%e3%81%ae%e4%b8%80%e3%82%b3%e3%83%9e-part2-1%e5%b9%b4%e7%94%9f/",
+        "label": "英語授業での一コマ-PART2-(1年生)",
+        "published": "2021-06-21"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%8b%b1%e8%aa%9e%e3%81%ae%e6%8e%88%e6%a5%ad%e3%81%a7%e3%81%ae%e4%b8%80%e3%82%b3%e3%83%9e1%e5%b9%b4%e7%94%9f/",
+        "label": "英語の授業での一コマ(1年生)",
+        "published": "2021-06-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-gardening-sweet-potatoes",
+    "year": 2021,
+    "start": "2021-06-11",
+    "end": "",
+    "title": "園芸委員会のサツマイモ植え付け",
+    "description": "放課後、園芸委員が校内の土を耕して、サツマイモの苗を植えました。",
+    "note": "委員の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%b5%e3%83%84%e3%83%9e%e3%82%a4%e3%83%a2%e3%81%ae%e6%a4%8d%e3%81%88%e4%bb%98%e3%81%91%e5%9c%92%e8%8a%b8%e5%a7%94%e5%93%a1%e4%bc%9a/",
+        "label": "サツマイモの植え付け(園芸委員会)",
+        "published": "2021-06-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-open-classes-canceled",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "公開授業の中止",
+    "description": "保護者会資料に、6月12日に予定されていた公開授業の中止が記録されています。",
+    "note": "2021年6月12日は当初の予定日です。登校して受けた同日の土曜授業は年譜の別項目にあります。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a/",
+        "label": "保護者会役員会報告",
+        "published": "2021-08-04"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E7%AC%AC2%E5%9B%9E%E5%BD%B9%E5%93%A1%E4%BC%9A.pdf",
+        "label": "第2回保護者会役員会の資料",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-year-one-parents-meeting",
+    "year": 2021,
+    "start": "2021-06",
+    "end": "",
+    "title": "1年生 学年・学級懇談会",
+    "description": "ベルホールで学年の取り組みを説明した後、各教室で保護者が家庭でのスマートフォンの使い方などを話し合いました。",
+    "note": "保護者会資料の予定は6月26日で、同日付の学校記事に実施報告があります。記事本文には実施日の明記がありません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/1%e5%b9%b4%e7%94%9f%e5%ad%a6%e5%b9%b4%e3%83%bb%e5%ad%a6%e7%b4%9a%e6%87%87%e8%ab%87%e4%bc%9a/",
+        "label": "1年生学年・学級懇談会",
+        "published": "2021-06-26"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a/",
+        "label": "保護者会役員会報告",
+        "published": "2021-08-04"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-first-term-finals",
+    "year": 2021,
+    "start": "2021-07-01",
+    "end": "",
+    "title": "1学期期末考査",
+    "description": "学校は1学期の期末考査が始まり、5日間の日程で行うと伝えました。",
+    "note": "開始日は確認できました。終了日は記事に明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88/",
+        "label": "１学期期末考査スタート",
+        "published": "2021-07-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-medical-career-lecture",
+    "year": 2021,
+    "start": "2021-07-07",
+    "end": "",
+    "title": "第1回 医系進学者育成プログラム",
+    "description": "感染症の影響で当初の回を実施できなかったプログラムが始まり、医学部入試についての講演が行われました。",
+    "note": "記事は前期課程の生徒にも言及していますが、参加学年の内訳は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac%ef%bc%91%e5%9b%9e%e5%8c%bb%e7%b3%bb%e9%80%b2%e5%ad%a6%e8%80%85%e8%82%b2%e6%88%90%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0-2/",
+        "label": "第１回医系進学者育成プログラム",
+        "published": "2021-07-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-tokimeki-certification",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "ときめきサポート制度認定式",
+    "description": "落語・講談や地域の動画制作など、生徒による4つの企画に採用通知書が渡されました。",
+    "note": "式の日と、前期課程の採用グループの学年内訳は本文から確認できません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%93%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e5%88%b6%e5%ba%a6%e8%aa%8d%e5%ae%9a%e5%bc%8f/",
+        "label": "令和３年度ときめきサポート制度認定式",
+        "published": "2021-07-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-first-term-family-conferences",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "1学期三者懇談会（案内）",
+    "description": "夏休みを前に、1学期の振り返りや今後の過ごし方を話し合う三者懇談会が案内されました。",
+    "note": "案内の日程は2021年7月15日・16日・19日です。各日の実施報告は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%91%e5%ad%a6%e6%9c%9f%e4%b8%89%e8%80%85%e6%87%87%e8%ab%87%e4%bc%9a/",
+        "label": "１学期三者懇談会",
+        "published": "2021-07-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-tokimeki-cty-visit",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "ときめきサポート 動画制作班のCTY見学",
+    "description": "動画制作班がケーブルテレビ局を訪れ、ニュース番組の収録、編集、放送準備などの工程を見学しました。",
+    "note": "訪問日と班員の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e3%80%90%e5%8b%95%e7%94%bb%e4%bd%9c%e6%88%90%e7%8f%ad%e3%80%91cty%e3%81%a7%e5%8b%95%e7%94%bb%e5%88%b6%e4%bd%9c%e3%81%ae/",
+        "label": "ときめきサポート【動画作成班】CTYで動画制作の現場を見学させていただきました。",
+        "published": "2021-12-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-second-term-finals",
+    "year": 2021,
+    "start": "2021-12-03",
+    "end": "",
+    "title": "2学期期末考査",
+    "description": "2学期の期末考査が始まりました。学校は12月8日までの日程と、土曜の交通ダイヤを案内しました。",
+    "note": "12月8日は案内上の最終日です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e6%9c%9f%e6%9c%ab%e8%80%83%e6%9f%bb%e3%81%8c%e3%81%af%e3%81%98%e3%81%be%e3%82%8a%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "2学期期末考査がはじまりました",
+        "published": "2021-12-03"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-student-suggestion-box",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "生徒会「みんなのポスト」のリニューアル",
+    "description": "学校生活や行事への提案を全校生徒から募る投書箱が、緑色の投書箱に変わりました。",
+    "note": "2022年1月の記事でリニューアルが紹介されています。切り替え日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%bf%e3%82%93%e3%81%aa%e3%81%ae%e3%83%9d%e3%82%b9%e3%83%88/",
+        "label": "みんなのポスト",
+        "published": "2021-05-07"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/23416/",
+        "label": "リニューアルされています",
+        "published": "2022-01-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-overseas-study-guidance",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "海外留学説明会",
+    "description": "生徒約10人が、海外の高校や大学に進学するための準備について話を聞きました。",
+    "note": "実施日と参加学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%b5%b7%e5%a4%96%e7%95%99%e5%ad%a6%e8%aa%ac%e6%98%8e%e4%bc%9a/",
+        "label": "海外留学説明会",
+        "published": "2022-02-16"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-school-community-graduation",
+    "year": 2021,
+    "start": "2022-03-01",
+    "end": "",
+    "title": "令和3年度卒業証書授与式を全校で祝う",
+    "description": "高等部の卒業証書授与式が行われ、学校は卒業生の門出を全校で祝ったと伝えました。",
+    "note": "在校生の学年別の参加方法は記事から確認できません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%93%e5%b9%b4%e5%ba%a6%e5%8d%92%e6%a5%ad%e8%a8%bc%e6%9b%b8%e6%8e%88%e4%b8%8e%e5%bc%8f/",
+        "label": "令和３年度卒業証書授与式",
+        "published": "2022-03-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-parents-awards",
+    "year": 2021,
+    "start": "2022-03",
+    "end": "",
+    "title": "保護者会主催の表彰式",
+    "description": "大会やコンクールで活躍した生徒を保護者会が表彰しました。学校記事では37人が表彰対象として紹介されています。",
+    "note": "3月16日の保護者会資料で実施済みと確認できます。表彰日と学年の内訳は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e4%b8%bb%e5%82%ac%e3%81%ae%e8%a1%a8%e5%bd%b0%e5%bc%8f/",
+        "label": "保護者会主催の表彰式",
+        "published": "2022-03-15"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-6/",
+        "label": "保護者会役員会報告",
+        "published": "2022-03-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2021-year-close-plan",
+    "year": 2021,
+    "start": "",
+    "end": "",
+    "title": "令和3年度 修了式（予定）",
+    "description": "年度末の保護者会資料に、鈴鹿中等教育学校の修了式の日程が掲載されました。",
+    "note": "記載の予定日は2022年3月23日です。式の実施報告は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-6/",
+        "label": "保護者会役員会報告",
+        "published": "2022-03-31"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E7%AC%AC10%E5%9B%9E%E3%80%80%E5%BD%B9%E5%93%A1%E4%BC%9A%E3%80%80%E4%BC%9A%E5%93%A1%E5%A0%B1%E5%91%8A.pdf",
+        "label": "第10回保護者会役員会の資料",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-gardening-activities",
+    "year": 2022,
+    "start": "2022-05",
+    "end": "",
+    "title": "園芸委員会の花壇整備とサツマイモの収穫",
+    "description": "園芸委員会が花壇を整備し、秋には育ったサツマイモを収穫しました。感染症対策で焼き芋は行わず、収穫した芋は持ち帰りました。",
+    "note": "5月の整備と秋の収穫が記事に残っています。作業の日付と参加学年の内訳は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%8a%b1%e5%a3%87%e3%81%ae%e6%95%b4%e5%82%99%ef%bc%81/",
+        "label": "花壇の整備！",
+        "published": "2022-05-24"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%b5%e3%83%84%e3%83%9e%e3%82%a4%e3%83%a2%e5%a4%a7%e5%8f%8e%e7%a9%ab%e7%a5%ad%ef%bc%81/",
+        "label": "サツマイモ大収穫祭！",
+        "published": "2022-10-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-self-expression-lecture",
+    "year": 2022,
+    "start": "2022-05-28",
+    "end": "",
+    "title": "保護者会講演会「自分らしく生きて行くこと」",
+    "description": "西原さつき氏が、トランスジェンダーとしての経験や活動をもとに、自分らしく生きることについて話しました。",
+    "note": "主な対象は保護者です。生徒の参加の有無は記事から確認できません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e4%b8%bb%e5%82%ac%ef%bc%89%e8%a5%bf%e5%8e%9f%e3%81%95%e3%81%a4%e3%81%8d%e6%b0%8f%e3%81%ae%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%80%8c%e8%87%aa%e5%88%86%e3%82%89/",
+        "label": "【保護者会】西原さつき氏の講演会「自分らしく生きて行くこと」開催しました",
+        "published": "2022-07-04"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-tokimeki-previous-year-reports",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "ときめきサポート 前年度の活動発表会",
+    "description": "前年度に採用された4グループが、1年間の活動や研究の成果を発表しました。",
+    "note": "発表会の日と、発表者・聴講者の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e7%99%ba%e8%a1%a8%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "ときめきサポート発表会が行われました",
+        "published": "2022-05-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-emc-masuyagroup-lecture",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "EMC放課後講演会「三重人に訊く」第1回",
+    "description": "マスヤグループの講師が、社会に出て信用を積み重ねることについて話しました。三年制・六年制を合わせて100人以上の生徒が参加しました。",
+    "note": "開催日と参加学年の内訳は本文で確認できません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/emc%e6%94%be%e8%aa%b2%e5%be%8c%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%80%8c%e4%b8%89%e9%87%8d%e4%ba%ba%e3%81%ab%e8%a8%8a%e3%81%8f%e3%80%8d%e7%ac%ac1%e5%9b%9e%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be/",
+        "label": "EMC放課後講演会「三重人に訊く」第1回を開催しました。",
+        "published": "2022-06-16"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-class-match-summer",
+    "year": 2022,
+    "start": "2022-07",
+    "end": "",
+    "title": "鈴６カップ（夏）",
+    "description": "フットサルやバスケットボール、UNOや大富豪などの競技が行われました。ミスト扇風機や散水装置で熱中症対策も行われました。",
+    "note": "7月の実施報告で、実施日と参加学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%ef%bc%96%e3%82%ab%e3%83%83%e3%83%97%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "鈴６カップが行われました",
+        "published": "2022-07-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-tokimeki-certification",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "ときめきサポート制度認定式",
+    "description": "講談・落語や地域の映像制作などの自主企画が採用され、認定書が渡されました。",
+    "note": "実施日の記載はありません。対象学年の生徒が採用グループにいたかは確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e8%aa%8d%e5%ae%9a%e5%bc%8f/",
+        "label": "令和４年度ときめきサポート認定式",
+        "published": "2022-07-14"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-community-workshop",
+    "year": 2022,
+    "start": "2022-07-31",
+    "end": "",
+    "title": "あそびとまなび SGSSのボランティア参加",
+    "description": "小学生向けの体験企画が再開され、鈴６のSGSSの生徒有志が運営に参加しました。",
+    "note": "来場者は主に校外の小学生です。ボランティア生徒の学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/suzuka-global-students-society-sgss-launches-new-project-takes-part-in-asobi-to-manabi-2022/",
+        "label": "Suzuka Global Students Society (SGSS) launches new project, takes part in Asobi to Manabi 2022",
+        "published": "2022-08-03"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-book-hunting",
+    "year": 2022,
+    "start": "2022-08-03",
+    "end": "",
+    "title": "ブックハンティング",
+    "description": "図書委員ら15人が丸善名古屋本店で学校図書館の蔵書を選びました。学校記事によると3年ぶりの開催でした。",
+    "note": "参加生徒の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%96%e3%83%83%e3%82%af%e3%83%8f%e3%83%b3%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f-2/",
+        "label": "ブックハンティングに行ってきました",
+        "published": "2022-08-03"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-student-teachers",
+    "year": 2022,
+    "start": "2022-09",
+    "end": "",
+    "title": "2学期の教育実習",
+    "description": "2学期に教育実習生10人が来校し、2週間または3週間の実習で授業を担当しました。",
+    "note": "個々の実習期間と担当学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%95%99%e8%82%b2%e5%ae%9f%e7%bf%92%e7%94%9f%e3%81%ae%e6%8e%88%e6%a5%ad%e3%81%ae%e6%a7%98%e5%ad%90/",
+        "label": "教育実習生の授業の様子",
+        "published": "2022-09-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-halloween",
+    "year": 2022,
+    "start": "2022-10-25",
+    "end": "",
+    "title": "SGSSと英語部のハロウィンパーティー",
+    "description": "SGSSと英語部が合同で企画し、生徒や教員が仮装やゲームを楽しみました。部員以外も参加できました。",
+    "note": "参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/sgss-and-english-club-collaboration-fun-halloween-party-by-sawa-muraoka-4th-grade-class-2-sgss-member/",
+        "label": "SGSS and English Club Collaboration: Fun Halloween Party! – By Sawa Muraoka 3rd Grade Class 2 SGSS Member",
+        "published": "2022-10-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-emc-ise-lecture",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "EMC放課後講演会「三重人に訊く」第2回",
+    "description": "伊勢角屋麦酒の鈴木成宗氏が、ビールづくりに取り組み、事業を発展させてきた経験を生徒に話しました。",
+    "note": "開催日と参加学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/emc%e6%94%be%e8%aa%b2%e5%be%8c%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%80%8c%e4%b8%89%e9%87%8d%e4%ba%ba%e3%81%ab%e8%a8%8a%e3%81%8f%e3%80%8d%e7%ac%ac2%e5%9b%9e%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be/",
+        "label": "EMC放課後講演会「三重人に訊く」第2回を開催しました",
+        "published": "2022-12-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-third-term-opening",
+    "year": 2022,
+    "start": "2023-01-10",
+    "end": "",
+    "title": "3学期始業式",
+    "description": "学校は、1月10日に始業式を終え、3学期が始まったと報告しました。",
+    "note": "出典は1年生の課題点検テストの記事です。2年生の始業式当日の進行は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%aa%b2%e9%a1%8c%e7%82%b9%e6%a4%9c%e3%83%86%e3%82%b9%e3%83%88%ef%bc%88%ef%bc%91%e5%b9%b4%e7%94%9f%ef%bc%89/",
+        "label": "課題点検テスト（１年生）",
+        "published": "2023-01-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-private-schools-art-exhibit",
+    "year": 2022,
+    "start": "2023-01-12",
+    "end": "2023-01-15",
+    "title": "第42回三重県私立中高等学校「私学展」",
+    "description": "三重県総合文化センターで開かれた展覧会に、鈴鹿中等教育学校の美術部と美術授業の作品が展示されました。",
+    "note": "出品者の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac42%e5%9b%9e%e4%b8%89%e9%87%8d%e7%9c%8c%e7%a7%81%e7%ab%8b%e4%b8%ad%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e3%80%8c%e7%a7%81%e5%ad%a6%e5%b1%95%e3%80%8d/",
+        "label": "第42回三重県私立中高等学校「私学展」",
+        "published": "2023-01-13"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-school-gate-lighting",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "正門前の横断歩道に防犯灯を設置",
+    "description": "鈴鹿ロータリークラブから防犯灯2基が寄贈され、正門前の横断歩道を照らすよう設置されました。寄贈式には生徒会執行部も参列しました。",
+    "note": "寄贈式・設置の実施日と、参列した生徒の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%b9%bf%e3%83%ad%e3%83%bc%e3%82%bf%e3%83%aa%e3%83%bc%e3%82%af%e3%83%a9%e3%83%96%e3%81%ab%e3%82%88%e3%82%8b%e9%98%b2%e7%8a%af%e7%81%af%e3%81%ae%e5%af%84%e8%b4%88%e5%bc%8f/",
+        "label": "鈴鹿ロータリークラブによる防犯灯の寄贈式",
+        "published": "2023-01-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-english-speech-contest",
+    "year": 2022,
+    "start": "2023-02-21",
+    "end": "",
+    "title": "前期課程 英語スピーチコンテスト",
+    "description": "1〜3年生の各学年から選ばれた生徒が英語で発表し、発表の様子は各教室に生中継されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%b9%e3%83%94%e3%83%bc%e3%83%81%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%88%ef%bc%91%e5%b9%b4%e7%94%9f%ef%bc%89/",
+        "label": "スピーチコンテストを行いました！（１年生）",
+        "published": "2023-02-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-tokimeki-results",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "令和4年度ときめきサポート発表会",
+    "description": "活動に取り組んだ6組が、地域や学校との協働、映像制作などの成果を発表しました。",
+    "note": "発表会の日と、対象学年の生徒の参加は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e7%99%ba%e8%a1%a8%e4%bc%9a/",
+        "label": "令和４年度ときめきサポート発表会",
+        "published": "2023-03-14"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e8%aa%8d%e5%ae%9a%e5%bc%8f/",
+        "label": "令和４年度ときめきサポート認定式",
+        "published": "2022-07-14"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-parents-awards",
+    "year": 2022,
+    "start": "2023-03",
+    "end": "",
+    "title": "保護者会表彰",
+    "description": "前期・後期課程で、さまざまな分野で活躍した1〜6年生の生徒約40人が表彰されました。",
+    "note": "3月15日の保護者会で実施済みと報告されています。表彰当日の日付は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e8%a1%a8%e5%bd%b0/",
+        "label": "保護者会表彰",
+        "published": "2023-03-15"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e7%ac%ac%ef%bc%99%e5%9b%9e%e5%bd%b9%e5%93%a1%e4%bc%9a%e3%80%80%e4%bc%9a%e5%93%a1%e5%a0%b1%e5%91%8a/",
+        "label": "令和４年度第９回役員会 会員報告",
+        "published": "2023-03-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2022-spring-class-match-plan",
+    "year": 2022,
+    "start": "",
+    "end": "",
+    "title": "年度末の鈴６カップ（予定）",
+    "description": "保護者会の資料に、年度末の鈴６カップの撮影予定が記載されています。",
+    "note": "資料にある撮影予定は2023年3月17日・18日です。実施の有無と参加学年は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E7%AC%AC%EF%BC%98%E5%9B%9E%E5%BD%B9%E5%93%A1%E4%BC%9A%E3%80%80%E4%BC%9A%E5%93%A1%E5%A0%B1%E5%91%8A/",
+        "label": "令和4年度第8回 保護者会役員会会員報告",
+        "published": "2023-02-19"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%94%e5%b9%b4%e5%ba%a6%e7%ac%ac%ef%bc%99%e5%9b%9e%e5%bd%b9%e5%93%a1%e4%bc%9a%e3%80%80%e4%bc%9a%e5%93%a1%e5%a0%b1%e5%91%8a/",
+        "label": "令和４年度第９回役員会 会員報告",
+        "published": "2023-03-30"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-new-year-measurements",
+    "year": 2023,
+    "start": "2023-04-11",
+    "end": "",
+    "title": "新学期の身体測定",
+    "description": "始業式の翌日、新年度の学校生活の一環として身長・体重・視力の測定が行われました。",
+    "note": "記事に学年別の日程は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%ba%ab%e4%bd%93%e6%b8%ac%e5%ae%9a/",
+        "label": "身体測定",
+        "published": "2023-04-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-spring-committees",
+    "year": 2023,
+    "start": "2023-05-01",
+    "end": "",
+    "title": "前期生徒会 専門委員会",
+    "description": "各クラスから選出された委員が集まり、委員長・副委員長を選び、年度の活動方針を話し合いました。6月の委員会では、保健委員が衛生用品を点検しました。",
+    "note": "6月分の活動は6月19日です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c%ef%bc%95%e5%b9%b4%e5%ba%a6%e5%89%8d%e6%9c%9f%e7%94%9f%e5%be%92%e4%bc%9a%e3%80%80%e5%b0%82%e9%96%80%e5%a7%94%e5%93%a1%e4%bc%9a/",
+        "label": "令和５年度前期生徒会 専門委員会",
+        "published": "2023-05-02"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e4%bc%9a%e3%80%80%e5%90%84%e7%a8%ae%e5%a7%94%e5%93%a1%e4%bc%9a%e3%81%ae%e9%96%8b%e5%82%ac/",
+        "label": "生徒会 各種委員会の開催",
+        "published": "2023-06-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-school-health-exams",
+    "year": 2023,
+    "start": "2023-05-22",
+    "end": "",
+    "title": "内科検診開始",
+    "description": "学校はベルホールを会場に、新年度の内科検診を始めました。",
+    "note": "学年ごとの日程と検診全体の終了日は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%86%85%e7%a7%91%e6%a4%9c%e8%a8%ba/",
+        "label": "内科検診",
+        "published": "2023-05-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-student-council-greetings",
+    "year": 2023,
+    "start": "2023-06",
+    "end": "",
+    "title": "生徒会の朝の挨拶運動",
+    "description": "生徒会役員が週ごとのグループに分かれ、毎朝、正門前で登校する生徒を迎えました。",
+    "note": "6月の記事で活動が確認できます。取り組みの開始日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%9c%9d%e3%81%ae%e6%8c%a8%e6%8b%b6%e9%81%8b%e5%8b%95/",
+        "label": "朝の挨拶運動",
+        "published": "2023-06-06"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-junior-speech-contest",
+    "year": 2023,
+    "start": "",
+    "end": "",
+    "title": "前期課程 弁論大会",
+    "description": "保護者会の6月の報告で、弁論大会に取り組んだ3年生の活躍が紹介されました。",
+    "note": "実施日と発表の題目、学年内での参加人数は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-10/",
+        "label": "保護者会役員会報告",
+        "published": "2023-06-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-book-hunting",
+    "year": 2023,
+    "start": "2023-08",
+    "end": "",
+    "title": "ブックハンティング",
+    "description": "図書委員ら15人が丸善名古屋本店を訪れ、学校図書館に置く本を選びました。",
+    "note": "記事は8月4日と木曜日を併記しており、2023年の暦とは曜日が一致しません。参加学年も明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%96%e3%83%83%e3%82%af%e3%83%8f%e3%83%b3%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f-3/",
+        "label": "ブックハンティングに行ってきました",
+        "published": "2023-08-18"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-student-teachers",
+    "year": 2023,
+    "start": "2023-09-04",
+    "end": "",
+    "title": "卒業生5人の教育実習",
+    "description": "母校で国語・数学・理科・社会を担当する卒業生5人が、授業の見学と準備から教育実習を始めました。",
+    "note": "実習先の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%95%99%e8%82%b2%e5%ae%9f%e7%bf%92/",
+        "label": "教育実習",
+        "published": "2023-09-05"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-disaster-supplies",
+    "year": 2023,
+    "start": "2023-09-20",
+    "end": "",
+    "title": "生徒会の防災備蓄倉庫点検",
+    "description": "生徒会執行部と教員が、個別防災セットや非常食、毛布など、記念館の備蓄品を点検しました。",
+    "note": "参加した執行部員の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%98%b2%e7%81%bd%e5%82%99%e8%93%84%e5%80%89%e5%ba%ab%e7%82%b9%e6%a4%9c%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "防災備蓄倉庫点検を行いました",
+        "published": "2023-09-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-plogging",
+    "year": 2023,
+    "start": "2023-09-23",
+    "end": "",
+    "title": "プロギングみえ 通学路の清掃",
+    "description": "生徒14人が、学校から近鉄平田町駅までの通学路などで、歩いたり走ったりしながらごみを拾いました。",
+    "note": "参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%97%e3%83%ad%e3%82%ae%e3%83%b3%e3%82%b0%e3%81%bf%e3%81%88%ef%bc%88%e3%83%9c%e3%83%a9%e3%83%b3%e3%83%86%e3%82%a3%e3%82%a2%e6%b4%bb%e5%8b%95/",
+        "label": "プロギングみえ（ボランティア活動)",
+        "published": "2023-09-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-autumn-committees",
+    "year": 2023,
+    "start": "2023-10-10",
+    "end": "",
+    "title": "第1回 後期生徒議会・専門委員会",
+    "description": "後期の委員会が始まり、保健委員会では感染症対策や健康についてのポスター掲示を話し合いました。",
+    "note": "委員長・副委員長は5年生から選ばれました。一般の委員の学年構成は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%be%8c%e6%9c%9f%e7%94%9f%e5%be%92%e8%ad%b0%e4%bc%9a%e3%80%80%e5%b0%82%e9%96%80%e5%a7%94%e5%93%a1%e4%bc%9a/",
+        "label": "後期生徒議会 専門委員会",
+        "published": "2023-10-11"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-commute-guidance",
+    "year": 2023,
+    "start": "2023-11-14",
+    "end": "",
+    "title": "一斉登校指導",
+    "description": "教職員が通学路に立ち、駅から学校までの道を歩く生徒に交通安全を呼びかけました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%80%e6%96%89%e7%99%bb%e6%a0%a1%e6%8c%87%e5%b0%8e/",
+        "label": "一斉登校指導",
+        "published": "2023-11-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-earthquake-lecture-plan",
+    "year": 2023,
+    "start": "",
+    "end": "",
+    "title": "防災講話「東日本大震災の記憶とこれから」（案内）",
+    "description": "保護者会の報告に、東日本大震災をテーマにした防災講話の案内が残っています。",
+    "note": "案内の日付は2023年11月17日です。実施の有無と対象学年は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-14/",
+        "label": "保護者会役員会報告",
+        "published": "2023-11-20"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-australian-delegation-visit",
+    "year": 2023,
+    "start": "2023-11-27",
+    "end": "2023-11-30",
+    "title": "オーストラリア姉妹港訪問団の来校",
+    "description": "学校は、オーストラリアからの姉妹港訪問団が来校したと保護者会に報告しました。",
+    "note": "出典は学校行事欄の記録です。交流の内容や対応した学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-15/",
+        "label": "保護者会役員会報告",
+        "published": "2024-01-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-emc-imuraya-lecture",
+    "year": 2023,
+    "start": "2023-12-12",
+    "end": "",
+    "title": "EMC放課後講演会「三重人に訊く」",
+    "description": "井村屋グループの中島伸子氏が、人の良いところに目を向けることや、柔軟に考えて困難に挑むことについて話しました。",
+    "note": "実施日は保護者会報告に記録されています。聴講した生徒の学年構成は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/emc%e6%94%be%e8%aa%b2%e5%be%8c%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%80%8c%e4%b8%89%e9%87%8d%e4%ba%ba%e3%81%ab%e8%a8%8a%e3%81%93%e3%81%86%e3%80%8d%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97/",
+        "label": "EMC放課後講演会「三重人に訊こう」を開催しました",
+        "published": "2023-12-13"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-15/",
+        "label": "保護者会役員会報告",
+        "published": "2024-01-09"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-winter-family-conferences",
+    "year": 2023,
+    "start": "2023-12-19",
+    "end": "",
+    "title": "2学期末の三者懇談会",
+    "description": "学校は12月19日から21日までの三者懇談会を案内し、並行して行われた課外授業も紹介しました。",
+    "note": "学校が案内した最終日は12月21日です。記事に写真と説明がある課外授業は2年生の分です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%89%e8%80%85%e6%87%87%e8%ab%87%e4%bc%9a%e5%8f%8a%e3%81%b3%e8%aa%b2%e5%a4%96%e6%8e%88%e6%a5%ad/",
+        "label": "三者懇談会及び課外授業",
+        "published": "2023-12-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-student-awards",
+    "year": 2023,
+    "start": "2024-03-13",
+    "end": "",
+    "title": "生徒資格等取得表彰・保護者会表彰",
+    "description": "昼休みには資格を取得した33人、放課後には部活動やコンクールで活躍した44人がそれぞれ表彰されました。",
+    "note": "表彰生徒の学年内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%94%9f%e5%be%92%e8%b3%87%e6%a0%bc%e7%ad%89%e5%8f%96%e5%be%97%e8%a1%a8%e5%bd%b0/",
+        "label": "生徒資格等取得表彰",
+        "published": "2024-03-13"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-18/",
+        "label": "保護者会役員会報告",
+        "published": "2024-03-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-model-un-tokai",
+    "year": 2023,
+    "start": "2024-03-16",
+    "end": "2024-03-17",
+    "title": "第9回模擬国連東海大会",
+    "description": "学校から4人が参加し、移民を議題にベルギー大使として交渉しました。1日目はオンライン、2日目は名古屋中学校・高等学校で行われました。",
+    "note": "参加生徒の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac%ef%bc%99%e5%9b%9e%e6%a8%a1%e6%93%ac%e5%9b%bd%e9%80%a3%e6%9d%b1%e6%b5%b7%e5%a4%a7%e4%bc%9a%e3%81%b8%e3%81%ae%e5%8f%82%e5%8a%a0/",
+        "label": "第９回模擬国連東海大会への参加",
+        "published": "2024-03-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-spring-class-match",
+    "year": 2023,
+    "start": "2024-03-18",
+    "end": "2024-03-19",
+    "title": "鈴６カップ",
+    "description": "生徒会主催のクラスマッチ。バスケットボール、ドッジボール、オセロやUNOなどが種目になりました。",
+    "note": "学校の当日案内と3月の保護者会資料の日付が一致し、4月の報告に撮影記録があります。4月の報告では日付に添えた曜日が異なります。対象学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%ef%bc%96%e3%82%ab%e3%83%83%e3%83%97%e9%96%8b%e5%82%ac/",
+        "label": "鈴６カップ開催",
+        "published": "2024-03-18"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-18/",
+        "label": "保護者会役員会報告",
+        "published": "2024-03-25"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-19/",
+        "label": "保護者会役員会報告",
+        "published": "2024-05-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2023-year-close-plan",
+    "year": 2023,
+    "start": "",
+    "end": "",
+    "title": "令和5年度 修了式（予定）",
+    "description": "保護者会資料で、年度を締めくくる修了式が案内されました。",
+    "note": "資料にある予定日は2024年3月22日です。式の実施報告は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-16/",
+        "label": "保護者会役員会報告",
+        "published": "2024-01-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-class-goals",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "クラス目標づくり",
+    "description": "各クラスで目標を話し合い、班で分担しながら折り紙や色鉛筆を使って掲示作品に仕上げました。",
+    "note": "記事には学年と作成日が記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%82%af%e3%83%a9%e3%82%b9%e7%9b%ae%e6%a8%99/",
+        "label": "クラス目標",
+        "published": "2024-05-02"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-sports-meeting-mie",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "体育祭準備 三重中学校・高等学校とのオンライン交流",
+    "description": "生徒会執行部が鈴青祭体育の部を企画するなか、競技の運営経験がある三重中学校・高等学校の生徒会からオンラインで話を聞きました。",
+    "note": "会議の実施日と本校側の生徒の学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%89%e9%87%8d%e4%b8%ad%e9%ab%98%e3%81%a8%e3%81%ae%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e3%83%9f%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0/",
+        "label": "三重中高とのオンラインミーティング",
+        "published": "2024-05-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-parents-meeting-spring",
+    "year": 2024,
+    "start": "2024-05-11",
+    "end": "",
+    "title": "学年懇談会・保護者会委員会総会",
+    "description": "各学年の懇談会と保護者会委員会の総会が行われ、懇談会では学年の目標などが説明されました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%ad%a6%e5%b9%b4%e6%87%87%e8%ab%87%e4%bc%9a%e3%83%bb%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e7%b7%8f%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "学年懇談会・保護者会総会が行われました",
+        "published": "2024-05-13"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-all-school-trip",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "全校遠足",
+    "description": "事前の保護者会資料に全校遠足があり、学校の英語記事にも学年ごとに異なる行き先で実施したとの記録があります。",
+    "note": "保護者会資料の予定は2024年6月19日です。6月24日掲載の英語記事は7月19日と記しており、実施日は確定できません。4年生の行き先も未確認です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-20/",
+        "label": "保護者会役員会報告",
+        "published": "2024-05-21"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/the-school-trip-by-shunki-ito-5th-grade-class-2/",
+        "label": "The School Trip by Shunki Ito, 5th Grade Class 2",
+        "published": "2024-06-24"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-sgss-english-booth",
+    "year": 2024,
+    "start": "2024-07-28",
+    "end": "",
+    "title": "三重県の私学フェアでのSGSS英語体験ブース",
+    "description": "三重県の私学フェアで、SGSSの生徒が小学生向けに英語を使う輪投げや釣りゲームなどを運営しました。",
+    "note": "記事の執筆者は5年生です。運営メンバー全体の学年は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/suzuka-global-students-society-sgss-takes-part-in-the-annual-mie-private-school-fair-2024-by-yuna-yamanaka-5th-year-class-2/",
+        "label": "Suzuka Global Students Society (SGSS) takes part in the annual Mie Private School Fair 2024 By Yuna Yamanaka, 5th Year, Class 2",
+        "published": "2024-08-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-student-teachers",
+    "year": 2024,
+    "start": "2024-09-02",
+    "end": "2024-09-20",
+    "title": "卒業生5人の教育実習",
+    "description": "保護者会資料に、卒業生5人が母校で教育実習に取り組んだことが記録されています。",
+    "note": "期間は学校からの報告に基づきます。担当学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-23/",
+        "label": "保護者会役員会報告",
+        "published": "2024-10-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-medical-career-autumn",
+    "year": 2024,
+    "start": "2024-09-26",
+    "end": "",
+    "title": "医系進学者育成プログラム 卒業生による進路講演",
+    "description": "三重大学医学部に進んだ卒業生が、医学部の学びや入試に向けた高校での過ごし方を話し、生徒の質問に答えました。",
+    "note": "参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac1%e5%9b%9e%e5%8c%bb%e7%b3%bb%e9%80%b2%e5%ad%a6%e8%80%85%e8%82%b2%e6%88%90%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0/",
+        "label": "第1回医系進学者育成プログラム",
+        "published": "2024-09-26"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-english-club-halloween",
+    "year": 2024,
+    "start": "2024-10-31",
+    "end": "",
+    "title": "英語部のハロウィンパーティー",
+    "description": "英語部員や放課後に集まった生徒が仮装し、椅子取りゲームやビンゴを楽しみました。",
+    "note": "参加した生徒の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%8f%e3%83%ad%e3%82%a6%e3%82%a3%e3%83%b3%e3%83%91%e3%83%bc%e3%83%86%e3%82%a3%e3%83%bc%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "ハロウィンパーティーを行いました",
+        "published": "2024-10-31"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-open-classes-autumn",
+    "year": 2024,
+    "start": "2024-11-09",
+    "end": "",
+    "title": "秋の公開授業",
+    "description": "保護者会の報告に、11月の土曜日の午前に公開授業があったことが記録されています。",
+    "note": "授業を公開した学年や教科は資料に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-24/",
+        "label": "保護者会役員会報告",
+        "published": "2024-11-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-parents-meeting-autumn-plan",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "秋の学年懇談会（1・4・5年生、予定）",
+    "description": "保護者会資料で、1・4・5年生の学年懇談会の日程が案内されました。",
+    "note": "予定日は2024年11月16日です。実施の有無と4年生の懇談内容は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-24/",
+        "label": "保護者会役員会報告",
+        "published": "2024-11-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-human-rights-lesson-plan",
+    "year": 2024,
+    "start": "",
+    "end": "",
+    "title": "人権教育授業研究発表（予定）",
+    "description": "保護者会資料の今後の行事に、人権教育授業研究発表が記載されました。",
+    "note": "予定日は2024年11月19日です。実施の有無と参加学年は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-24/",
+        "label": "保護者会役員会報告",
+        "published": "2024-11-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-classroom-waxing",
+    "year": 2024,
+    "start": "2024-12-23",
+    "end": "",
+    "title": "冬休み前の教室のワックスがけ",
+    "description": "2学期終業式のあと、一部の生徒が教室に残り、床のワックスがけを行いました。",
+    "note": "記事で紹介された教室の学年は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%8d%e3%82%8c%e3%81%84%e3%81%aa%e6%95%99%e5%ae%a4%e3%81%a7/",
+        "label": "きれいな教室で",
+        "published": "2024-12-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-parents-awards",
+    "year": 2024,
+    "start": "2025-03-11",
+    "end": "",
+    "title": "保護者会による優秀生徒表彰",
+    "description": "学校が保護者会の役員会で報告した記録によると、年度末に36人の生徒が表彰されました。",
+    "note": "表彰生徒の学年内訳は資料に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-27/",
+        "label": "保護者会役員会報告",
+        "published": "2025-03-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-medical-career-spring",
+    "year": 2024,
+    "start": "2025-03-12",
+    "end": "",
+    "title": "医系進学者育成プログラム 3月の卒業生講話",
+    "description": "三重大学医学部で学ぶ卒業生が、在学中の学校生活や大学での学び、医学部受験について話しました。",
+    "note": "参加学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%8c%bb%e7%b3%bb%e9%80%b2%e5%ad%a6%e8%80%85%e8%82%b2%e6%88%90%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "医系進学者育成プログラムが行われました（３月）",
+        "published": "2025-03-12"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2024-human-rights-forum-9",
+    "year": 2024,
+    "start": "2025-03-17",
+    "end": "",
+    "title": "第9回いじめ防止人権フォーラム",
+    "description": "学年を越えて集まった15人が、子どもの権利といじめについてグループで話し合い、意見を発表しました。",
+    "note": "参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac%ef%bc%99%e5%9b%9e%e3%81%84%e3%81%98%e3%82%81%e9%98%b2%e6%ad%a2%e4%ba%ba%e6%a8%a9%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "第９回いじめ防止人権フォーラムが行われました",
+        "published": "2025-03-21"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-full-course-schedule",
+    "year": 2025,
+    "start": "2025-04",
+    "end": "",
+    "title": "5年生 7限授業と放課後講座が本格化",
+    "description": "5年生では短時間の朝の小テスト「BC」、7限授業、放課後講座が本格的に始まりました。",
+    "note": "4月の授業風景の記事に、個別の開始日は記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%ef%bc%88%ef%bc%95%e5%b9%b4%e7%94%9f%ef%bc%89%e6%8e%88%e6%a5%ad%e9%a2%a8%e6%99%af/",
+        "label": "（５年生）授業風景",
+        "published": "2025-04-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-parents-meeting-plan",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "5月の学年懇談会（予定）",
+    "description": "学校は後期課程を午前、前期課程を午後とする学年懇談会の日程を保護者会に案内しました。",
+    "note": "案内の予定日は2025年5月17日です。実施報告と5年生の内容は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-28/",
+        "label": "保護者会役員会報告",
+        "published": "2025-04-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-sports-festival",
+    "year": 2025,
+    "start": "2025-06",
+    "end": "",
+    "title": "鈴青祭 体育の部",
+    "description": "全学年が集まり、色別のダンス、綱引き、リレーなどで競いました。会場は四日市の中央緑地でした。",
+    "note": "事前案内は6月13日、学校発行の英字新聞は6月15日と記載しています。日付が一致しないため、実施月までを登録しています。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=11",
+        "label": "学校発行の英字新聞 第7号 p.11（体育の部の開催報告）",
+        "published": ""
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e4%bd%93%e8%82%b2%e3%81%ae%e9%83%a8%e3%81%ae%e7%b7%b4%e7%bf%92%e5%be%8c%e6%9c%9f%e8%aa%b2%e7%a8%8b/",
+        "label": "（後期課程）鈴青祭体育の部の練習",
+        "published": "2025-06-11"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a-28/",
+        "label": "保護者会役員会報告",
+        "published": "2025-04-15"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-cebu-partnership",
+    "year": 2025,
+    "start": "2025-08",
+    "end": "",
+    "title": "セブ大学との連携協定",
+    "description": "第2回セブ島集中英語研修に合わせて、学園とセブ大学が5年間の協定を結びました。研修には中等教育学校と鈴鹿高等学校から計23人が参加しました。",
+    "note": "研修は2025年8月3日〜17日です。5年生の研修参加の有無と協定締結の日は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/suzuka-kyoei-educational-institution-and-university-of-cebu-sign-five-year-partnership-during-2nd-cebu-island-english-immersion-course/",
+        "label": "Suzuka Kyoei Educational Institution and University of Cebu Sign Five-Year Partnership during 2nd Cebu Island English Immersion Course",
+        "published": "2025-09-08"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=5",
+        "label": "学校発行の英字新聞 第7号 p.5（協定についてのインタビュー）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-chemistry-club-festival-preparation",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "科学部 文化祭に向けた発光実験",
+    "description": "科学部が文化祭の舞台発表の準備として、西館理科室で薬品の発光を確かめる実験に取り組みました。",
+    "note": "実験日と参加生徒の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%9d%92%e7%a5%ad%e3%81%a7%e3%81%ae%e7%99%ba%e8%a1%a8%e3%81%ae%e3%81%9f%e3%82%81%e3%81%ae%e5%8c%96%e5%ad%a6%e5%ae%9f%e9%a8%93%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "鈴青祭での発表のための化学実験を行いました",
+        "published": "2025-08-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-english-composition-contest",
+    "year": 2025,
+    "start": "2025-09-07",
+    "end": "",
+    "title": "三重県高等学校英作文コンテスト",
+    "description": "5年生6人と4年生2人が津西高校での大会に参加しました。未来に届く手紙を題材に、辞書を使いながら英語で作品を書きました。",
+    "note": "参加チームの一つは3位で、10月4日の表彰式に出席しました。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=9",
+        "label": "学校発行の英字新聞 第7号 p.9（英作文コンテストの報告）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-english-speech-contest",
+    "year": 2025,
+    "start": "2025-10-04",
+    "end": "",
+    "title": "三重県高等学校英語スピーチコンテスト",
+    "description": "5年生が本選に出場し、若い世代が政治に関心を持ち、意見を伝えることについて英語で発表しました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=10",
+        "label": "学校発行の英字新聞 第7号 p.10（英語スピーチコンテストの報告）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-parents-lecture",
+    "year": 2025,
+    "start": "2025-11-29",
+    "end": "",
+    "title": "私学保護者会連合会 講演会",
+    "description": "学校を会場に、棋士の杉本昌隆氏が子どもの育ちをテーマに講演しました。",
+    "note": "開催報告と事前資料を照合しました。主催は保護者会連合会で、生徒の聴講の有無は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "講演会を行いました",
+        "published": "2025-12-01"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e6%96%b0%e6%97%a7%e5%bd%b9%e5%93%a1%e4%bc%9a%e5%a0%b1%e5%91%8a/",
+        "label": "保護者会新旧役員会報告",
+        "published": "2025-06-04"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bf%9d%e8%ad%b7%e8%80%85%e4%bc%9a%e5%bd%b9%e5%93%a1%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f-4/",
+        "label": "保護者会役員会を開催しました",
+        "published": "2025-11-13"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-future-navi-robotics",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "第10回 鈴６未来ナビ ロボット制作の講演",
+    "description": "卒業生のロボットクリエーターがロボット開発の歩みを話し、生徒は制作したロボットと一緒に歩く体験をしました。",
+    "note": "講演日と参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac10-%e5%9b%9e%e9%88%b4%ef%bc%96%e6%9c%aa%e6%9d%a5%e3%83%8a%e3%83%93-%ef%bd%9e%e5%ad%a6%e5%95%8f%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%aa%e3%82%a2%e3%81%ae%e6%89%89%ef%bd%9e/",
+        "label": "第10 回鈴６未来ナビ ～学問・キャリアの扉～",
+        "published": "2025-12-25"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-okinawa-school-trip",
+    "year": 2025,
+    "start": "2026-02-03",
+    "end": "2026-02-06",
+    "title": "5年生 沖縄研修旅行",
+    "description": "ひめゆりの塔や平和祈念公園で沖縄戦について学び、地域で暮らす外国出身の人たちとの交流や、班別行動を行いました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=5",
+        "label": "学校発行の英字新聞 第7号 p.5（5年生の沖縄研修報告）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-model-un-practice-operation",
+    "year": 2025,
+    "start": "2026-02",
+    "end": "",
+    "title": "5年生 模擬国連合同練習会の運営",
+    "description": "5年生2人が名古屋中学校・高等学校での合同練習会で、会議を進める運営役を務めました。",
+    "note": "翌年度の学校記事に2026年2月の取り組みとして記録されています。日は明記されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac%ef%bc%91%e5%9b%9e-%e6%a8%a1%e6%93%ac%e5%9b%bd%e9%80%a3-%e9%88%b4%e4%b8%ad%e5%a4%a7%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "第１回 模擬国連 鈴中大会を開催しました！",
+        "published": "2026-07-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-senior-send-off",
+    "year": 2025,
+    "start": "2026-03-01",
+    "end": "",
+    "title": "5年生代表による送辞（4期生卒業式）",
+    "description": "ベルアリーナでの4期生卒業式で、5年生の在校生代表が先輩への感謝と祝福を伝えました。",
+    "note": "5期生の卒業式とは別の、在校生として参加した記録です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ba%a6%e5%8d%92%e6%a5%ad%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "令和7年度卒業式を行いました",
+        "published": "2026-03-01"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=10",
+        "label": "学校発行の英字新聞 第7号 p.10（卒業式と5年生代表の送辞）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-alumni-roundtable",
+    "year": 2025,
+    "start": "",
+    "end": "",
+    "title": "「鈴６の輪」卒業生と在校生の座談会",
+    "description": "企業経営や市政で活動する卒業生が、全学年の希望者からの質問に、自身の進路や仕事での経験をもとに答えました。",
+    "note": "同日の講演会は4年生対象です。座談会の日と5年生の参加人数は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%a4%be%e4%bc%9a%e3%81%a7%e6%b4%bb%e8%ba%8d%e3%81%99%e3%82%8b%e5%85%88%e8%bc%a9%e3%81%8b%e3%82%89%e5%ad%a6%e3%81%b6%e3%80%8c%e9%88%b4%ef%bc%96%e3%81%ae%e8%bc%aa%e3%80%8d/",
+        "label": "社会で活躍する先輩から学ぶ「鈴６の輪」",
+        "published": "2026-03-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-human-rights-forum-11",
+    "year": 2025,
+    "start": "2026-03-17",
+    "end": "",
+    "title": "第11回いじめ防止・人権フォーラム",
+    "description": "学年を越えて集まった9人が、いじめが人間関係や社会とのつながりに及ぼす影響について話し合いました。",
+    "note": "参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac11%e5%9b%9e%e3%81%84%e3%81%98%e3%82%81%e9%98%b2%e6%ad%a2%e3%83%bb%e4%ba%ba%e6%a8%a9%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "第11回いじめ防止・人権フォーラムを開催しました",
+        "published": "2026-03-19"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2025-sgss-year-end",
+    "year": 2025,
+    "start": "2026-03-18",
+    "end": "",
+    "title": "SGSS年度総会と6年生の送別",
+    "description": "SGSSが活動を振り返り、翌年度についての案内や6年生の表彰を行いました。送別の場では下級生が先輩に質問し、思い出を語り合いました。",
+    "note": "下級生の学年内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/sgss%e5%b9%b4%e5%ba%a6%e7%b7%8f%e4%bc%9a/",
+        "label": "SGSS年度総会",
+        "published": "2026-03-31"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/wp-content/uploads/The-Suzuka-Times-Volume-VII.pdf#page=10",
+        "label": "学校発行の英字新聞 第7号 p.10（SGSSの年度総会）",
+        "published": ""
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-school-official-note-launch",
+    "year": 2026,
+    "start": "2026-04-05",
+    "end": "",
+    "title": "学校公式noteの開設告知",
+    "description": "学校が公式noteを開設し、生徒・教員・保護者の視点から、学校生活や取り組みを発信すると案内しました。",
+    "note": "日付は学校サイトでの告知日です。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e9%88%b4%e9%b9%bf%e4%b8%ad%e7%ad%89%e6%95%99%e8%82%b2%e5%ad%a6%e6%a0%a1%e5%85%ac%e5%bc%8fnote/",
+        "label": "鈴鹿中等教育学校公式note",
+        "published": "2026-04-05"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-cohort-study-camp",
+    "year": 2026,
+    "start": "",
+    "end": "",
+    "title": "5期生 学習合宿",
+    "description": "6年生に進級した5期生の学年通信で、直近に行われた学習合宿での集中した取り組みが紹介されました。",
+    "note": "実施日が明記されておらず、2025年度末と2026年度初めのどちらかは確認できていません。進級時の報告に合わせて2026年度に置いています。",
+    "articles": [
+      {
+        "url": "https://note.com/suzuka6/n/n555a4d0787f1",
+        "label": "学校公式note（5期生の学年通信と学習合宿）",
+        "published": "2026-04-10"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-high-school-sports-activities",
+    "year": 2026,
+    "start": "2026-05",
+    "end": "",
+    "title": "三重県高校総体 後期課程の部活動",
+    "description": "5月29日から始まる県高校総体に向けて後期課程の複数の部が練習し、6年生も出場しました。学校は自転車ロード競技での6年生の活躍を報告しています。",
+    "note": "大会全体の終了日と6年生の出場種目の全容は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/29700/",
+        "label": "頑張れ！鈴中生！！！",
+        "published": "2026-05-27"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e4%b8%89%e9%87%8d%e7%9c%8c%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%b7%8f%e5%90%88%e4%bd%93%e8%82%b2%e5%a4%a7%e4%bc%9a%e8%87%aa%e8%bb%a2%e8%bb%8a%e7%ab%b6%e6%8a%80%e5%a4%a7%e4%bc%9a-%e3%83%ad%e3%83%bc/",
+        "label": "三重県高等学校総合体育大会自転車競技大会 ロード競技 優勝",
+        "published": "2026-06-03"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-tokimeki-certification",
+    "year": 2026,
+    "start": "",
+    "end": "",
+    "title": "ときめきサポート認定式",
+    "description": "模擬国連活動や宇宙エレベーターロボット競技会など、生徒が企画した取り組みが支援対象に選ばれました。",
+    "note": "認定式の日と採択された生徒の学年内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%81%a8%e3%81%8d%e3%82%81%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88%e8%aa%8d%e5%ae%9a%e5%bc%8f%e3%82%92%e8%a1%8c%e3%81%84%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "ときめきサポート認定式を行いました",
+        "published": "2026-06-24"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-first-school-model-un",
+    "year": 2026,
+    "start": "2026-07-19",
+    "end": "",
+    "title": "第1回 模擬国連 鈴中大会",
+    "description": "鈴鹿中等教育学校が初の校内模擬国連大会を開催しました。名古屋中学校・高等学校の生徒も参加し、国を代表して交渉しました。",
+    "note": "本校の大使は1〜5年生です。前年度に5期生が運営の練習に関わりましたが、この日の6年生の運営参加は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e7%ac%ac%ef%bc%91%e5%9b%9e-%e6%a8%a1%e6%93%ac%e5%9b%bd%e9%80%a3-%e9%88%b4%e4%b8%ad%e5%a4%a7%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/",
+        "label": "第１回 模擬国連 鈴中大会を開催しました！",
+        "published": "2026-07-28"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-book-hunting",
+    "year": 2026,
+    "start": "",
+    "end": "",
+    "title": "ブックハンティング",
+    "description": "図書委員ら19人が丸善名古屋本店で蔵書を選び、2学期に図書館に特設コーナーが設けられると案内されました。",
+    "note": "実施日と参加した生徒の学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e3%83%96%e3%83%83%e3%82%af%e3%83%8f%e3%83%b3%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%81%ab%e8%a1%8c%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f-4/",
+        "label": "ブックハンティングに行ってきました",
+        "published": "2026-08-17"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-waseda-partnership",
+    "year": 2026,
+    "start": "2026-08-28",
+    "end": "",
+    "title": "早稲田大学との地域探究学習の連携協定",
+    "description": "学園が早稲田大学デモクラシー創造研究所と、地域探究学習を推進する包括連携協定を結びました。",
+    "note": "協定に基づく記事内の政策提案授業は4年生が対象です。6年生の関与は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%9c%b0%e5%9f%9f%e3%81%ae%e6%9c%aa%e6%9d%a5%e3%82%92%e8%80%83%e3%81%88%e3%82%8b%e3%80%82%e6%97%a9%e7%a8%b2%e7%94%b0%e5%a4%a7%e5%ad%a6%e3%81%a8%e3%81%ae%e9%80%a3%e6%90%ba%e3%81%8c%e3%82%b9%e3%82%bf/",
+        "label": "地域の未来を考える。早稲田大学との連携がスタート！",
+        "published": "2026-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-school-painting-unveiling",
+    "year": 2026,
+    "start": "",
+    "end": "",
+    "title": "寄贈絵画「水路」のお披露目会",
+    "description": "ベルホールへの絵画の寄贈に際し、作者が来校して作品に込めた思いを話し、生徒からの質問に答えました。",
+    "note": "実施日と参加学年は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e5%af%84%e8%b4%88%e7%b5%b5%e7%94%bb%e3%81%ae%e3%81%8a%e6%8a%ab%e9%9c%b2%e7%9b%ae%e4%bc%9a%e3%81%8c%e8%a1%8c%e3%82%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "寄贈絵画のお披露目会が行われました",
+        "published": "2026-10-07"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-future-navi-psychology",
+    "year": 2026,
+    "start": "2026-10-22",
+    "end": "",
+    "title": "鈴６未来ナビ 心理学の講演",
+    "description": "名城大学の講師が、身近な疑問や特殊詐欺の防止を切り口に、事例や実験を交えて心理学を紹介しました。",
+    "note": "参加学年の内訳は記事に記載されていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%e6%94%be%e8%aa%b2%e5%be%8c%e3%82%ad%e3%83%a3%e3%83%aa%e3%82%a2%e6%95%99%e8%82%b2%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0%e3%80%8c%e9%88%b4%ef%bc%96%e6%9c%aa%e6%9d%a5%e3%83%8a%e3%83%93%e3%80%8d/",
+        "label": "放課後キャリア教育プログラム「鈴６未来ナビ」を実施しました",
+        "published": "2026-10-23"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-anniversary-ceremony-plan",
+    "year": 2026,
+    "start": "",
+    "end": "",
+    "title": "創立40周年記念式典・講演会（予定）",
+    "description": "学園は在校生と保護者を対象に、イスのサンケイホール鈴鹿で記念式典と、古生物学者の真鍋真氏による講演を行うと案内しました。",
+    "note": "予定日は2026年11月20日です。式典・講演会当日の開催報告は確認できていません。",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/newspost/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-4/",
+        "label": "学園のプレスリリース（記念式典・講演会の案内）",
+        "published": "2026-10-20"
+      },
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/2%e5%ad%a6%e6%9c%9f%e3%81%8c%e5%a7%8b%e6%a5%ad%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "label": "2学期が始業しました",
+        "published": "2026-09-01"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "fy2026-december-practice-exam",
+    "year": 2026,
+    "start": "2026-12-11",
+    "end": "",
+    "title": "6年生 大学入学共通テストに向けた模擬試験",
+    "description": "大学入学共通テストまで約1か月となった時期に、6年生は校内で終日の模擬試験に臨みました。",
+    "note": "",
+    "articles": [
+      {
+        "url": "https://suzukakyoei.ed.jp/suzuka6/news/%E3%81%84%E3%81%A4%E3%82%82%E3%81%A8%E9%81%95%E3%81%86%E3%80%81%E9%9D%99%E3%81%8B%E3%81%AA%E6%A0%A1%E8%88%8E%E3%80%82/",
+        "label": "いつもと違う、静かな校舎。",
+        "published": "2026-12-11"
+      }
+    ],
+    "visible": true
+  }
+]
